@@ -1,15 +1,11 @@
 {
-  "updated": "2026-11-30T20:02:06.677881+00:00",
+  "updated": "2026-12-02T04:08:10.486329+00:00",
   "prices": {
     "QQQ": {
-      "close": 658.849,
-      "date": "2026-11-30",
-      "change_pct": 1.21,
+      "close": 670.01,
+      "date": "2026-12-01",
+      "change_pct": 1.8,
       "history": [
-        {
-          "date": "2026-09-04",
-          "close": 718.96
-        },
         {
           "date": "2026-09-08",
           "close": 718.36
@@ -244,19 +240,19 @@
         },
         {
           "date": "2026-11-30",
-          "close": 658.849
+          "close": 658.15
+        },
+        {
+          "date": "2026-12-01",
+          "close": 670.01
         }
       ]
     },
     "AAPL": {
-      "close": 355.13,
-      "date": "2026-11-30",
-      "change_pct": -0.95,
+      "close": 351.19,
+      "date": "2026-12-01",
+      "change_pct": -0.79,
       "history": [
-        {
-          "date": "2026-09-04",
-          "close": 319.97
-        },
         {
           "date": "2026-09-08",
           "close": 316.22
@@ -491,19 +487,19 @@
         },
         {
           "date": "2026-11-30",
-          "close": 355.13
+          "close": 354.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 351.19
         }
       ]
     },
     "MSFT": {
-      "close": 488.12,
-      "date": "2026-11-30",
-      "change_pct": -0.96,
+      "close": 475.46,
+      "date": "2026-12-01",
+      "change_pct": -2.41,
       "history": [
-        {
-          "date": "2026-09-04",
-          "close": 499.7
-        },
         {
           "date": "2026-09-08",
           "close": 493.95
@@ -738,19 +734,19 @@
         },
         {
           "date": "2026-11-30",
-          "close": 488.12
+          "close": 487.2
+        },
+        {
+          "date": "2026-12-01",
+          "close": 475.46
         }
       ]
     },
     "NVDA": {
-      "close": 150.69,
-      "date": "2026-11-30",
-      "change_pct": 0.13,
+      "close": 156.67,
+      "date": "2026-12-01",
+      "change_pct": 2.7,
       "history": [
-        {
-          "date": "2026-09-04",
-          "close": 230.36
-        },
         {
           "date": "2026-09-08",
           "close": 225.73
@@ -985,19 +981,19 @@
         },
         {
           "date": "2026-11-30",
-          "close": 150.69
+          "close": 152.55
+        },
+        {
+          "date": "2026-12-01",
+          "close": 156.67
         }
       ]
     },
     "AMZN": {
-      "close": 257.29,
-      "date": "2026-11-30",
-      "change_pct": 1.25,
+      "close": 262.48,
+      "date": "2026-12-01",
+      "change_pct": 1.45,
       "history": [
-        {
-          "date": "2026-09-04",
-          "close": 258.51
-        },
         {
           "date": "2026-09-08",
           "close": 256.97
@@ -1232,19 +1228,19 @@
         },
         {
           "date": "2026-11-30",
-          "close": 257.29
+          "close": 258.74
+        },
+        {
+          "date": "2026-12-01",
+          "close": 262.48
         }
       ]
     },
     "GOOGL": {
-      "close": 292.22,
-      "date": "2026-11-30",
-      "change_pct": 6.28,
+      "close": 299.98,
+      "date": "2026-12-01",
+      "change_pct": 1.63,
       "history": [
-        {
-          "date": "2026-09-04",
-          "close": 338.46
-        },
         {
           "date": "2026-09-08",
           "close": 338.36
@@ -1479,19 +1475,19 @@
         },
         {
           "date": "2026-11-30",
-          "close": 292.22
+          "close": 295.16
+        },
+        {
+          "date": "2026-12-01",
+          "close": 299.98
         }
       ]
     },
     "META": {
-      "close": 631.96,
-      "date": "2026-11-30",
-      "change_pct": 0.48,
+      "close": 647.97,
+      "date": "2026-12-01",
+      "change_pct": 2.29,
       "history": [
-        {
-          "date": "2026-09-04",
-          "close": 616.77
-        },
         {
           "date": "2026-09-08",
           "close": 613.48
@@ -1726,19 +1722,19 @@
         },
         {
           "date": "2026-11-30",
-          "close": 631.96
+          "close": 633.47
+        },
+        {
+          "date": "2026-12-01",
+          "close": 647.97
         }
       ]
     },
     "TSLA": {
-      "close": 413.725,
-      "date": "2026-11-30",
-      "change_pct": 3.43,
+      "close": 424.46,
+      "date": "2026-12-01",
+      "change_pct": 2.59,
       "history": [
-        {
-          "date": "2026-09-04",
-          "close": 354.08
-        },
         {
           "date": "2026-09-08",
           "close": 368.16
@@ -1973,19 +1969,19 @@
         },
         {
           "date": "2026-11-30",
-          "close": 413.725
+          "close": 413.73
+        },
+        {
+          "date": "2026-12-01",
+          "close": 424.46
         }
       ]
     },
     "AVGO": {
-      "close": 326.62,
-      "date": "2026-11-30",
-      "change_pct": 4.57,
+      "close": 341.86,
+      "date": "2026-12-01",
+      "change_pct": 5.41,
       "history": [
-        {
-          "date": "2026-09-04",
-          "close": 357.9
-        },
         {
           "date": "2026-09-08",
           "close": 368.56
@@ -2220,19 +2216,19 @@
         },
         {
           "date": "2026-11-30",
-          "close": 326.62
+          "close": 324.3
+        },
+        {
+          "date": "2026-12-01",
+          "close": 341.86
         }
       ]
     },
     "AMD": {
-      "close": 430.975,
-      "date": "2026-11-30",
-      "change_pct": 1.52,
+      "close": 463.7,
+      "date": "2026-12-01",
+      "change_pct": 8.4,
       "history": [
-        {
-          "date": "2026-09-04",
-          "close": 477.57
-        },
         {
           "date": "2026-09-08",
           "close": 505.74
@@ -2467,19 +2463,19 @@
         },
         {
           "date": "2026-11-30",
-          "close": 430.975
+          "close": 427.78
+        },
+        {
+          "date": "2026-12-01",
+          "close": 463.7
         }
       ]
     },
     "NFLX": {
-      "close": 61.425,
-      "date": "2026-11-30",
-      "change_pct": 0.81,
+      "close": 61.02,
+      "date": "2026-12-01",
+      "change_pct": -0.91,
       "history": [
-        {
-          "date": "2026-09-04",
-          "close": 78.25
-        },
         {
           "date": "2026-09-08",
           "close": 76.77
@@ -2714,19 +2710,19 @@
         },
         {
           "date": "2026-11-30",
-          "close": 61.425
+          "close": 61.58
+        },
+        {
+          "date": "2026-12-01",
+          "close": 61.02
         }
       ]
     },
     "COST": {
-      "close": 1081.27,
-      "date": "2026-11-30",
-      "change_pct": -1.51,
+      "close": 1077.0601,
+      "date": "2026-12-01",
+      "change_pct": -0.25,
       "history": [
-        {
-          "date": "2026-09-04",
-          "close": 915.74
-        },
         {
           "date": "2026-09-08",
           "close": 910.18
@@ -2961,29 +2957,63 @@
         },
         {
           "date": "2026-11-30",
-          "close": 1081.27
+          "close": 1079.73
+        },
+        {
+          "date": "2026-12-01",
+          "close": 1077.0601
         }
       ]
     }
   },
   "news": [
     {
-      "title": "Giant AI stock listings undercut key source of support for US stocks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWJFYnV3dDJQSUd2X0RwWnlSUnBhN21KWlZLWlMzbDNxQTlEN01YOWgtOUdnSUJYTE9Xc1pFX2dvUEVBS01PeW5sb2VPQjBFRzhubS1ZMXhfQjRmbmFmNGZjNFlqczItbFpObjRvaDJqSjJLdlpwNDlIX2pub2dUQkQ0dk5NZXljV0U3c0xSNGNEc1lmZTNoaXVsS3ZCaXpmZmJSYkJKNHcydHZVZ2VJc3RfZ3FvcTFE?oc=5",
-      "source": "Reuters",
-      "published": "2026-11-30 06:02 UTC"
+      "title": "AI Stocks See Buying Return as Nasdaq Rises 1.3% - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY1dhMGJ1emtPeE9JSWlhNXB4SGxIUWF5SXE1dmpaNzNsQkFoQ3FWUFN2WE1hcm5mUW5ZY0Roem5RdGR5b0RBUE1falNnSnphcENZaGdfb0lNV25INWZhS0VoR3JyU3c2OWdwb09SeGlYdHNwUmdHbjlnRFdMVEUwLWtUYUt0ZDFfbVBRUkJ3?oc=5",
+      "source": "조선일보",
+      "published": "2026-12-01 22:22 UTC"
     },
     {
-      "title": "Nasdaq rises as AI stocks recover, but Wall Street remains set for November losses - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNWtSLVBJUTVIdG5SWWo3WWdIMFFaNmJXbnFDRFl3djZsNV9VbS1XNF9IZWQ1SC1MNHN4cFdxVlZncVpURjNjSGdBZFlmdmozcExrX19qWmlacW5UN2w5VlI4WGlxcHRtUmhqaHA0VkpNT2JFRnpaMVVGbjRzLTFCZUFSMmFpdkx4M19VV2VtY29SSllDMVNUbkxNSDNfRzJOcU5EOTB3aDZkZ283RUExTkNKMzYtMEFwVEhNbGFuT3JCOVBRcnAzNTJBNHVpZU8wRXI4TQ?oc=5",
+      "title": "Nasdaq rises 1.3% as Nvidia leads AI stocks higher - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOTRhOXhaNUpWcTFPMlNURGh3U2haeC0xUG9fOWFQUGVMSXNEN3hQUFdkclhwdzFOWXoxM0xBM1dYUk1uWHphLW82Smp5OWpXUEN1NVdmWnhJRm1CeXkxZW9rMFY4clVPTndPRGtqdlE0SHNfVFRVOVRJUVJfTW5NNVFib2FtZW82ODVTQlRnMUFvQmJHRk1ROVZWRFIxbG9ZZHpFN3lxRmE1QQ?oc=5",
       "source": "TradingView",
-      "published": "2026-11-30 14:42 UTC"
+      "published": "2026-12-01 21:31 UTC"
     },
     {
-      "title": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Tech Stocks Gain Ground — SNDK, TSLA, SPCX i - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNb0ZwV0UwRzFCbzcydEZ6LU5FeFJKYVJ6MjNSRng4MHZPb3owUU1xeW1tdTBrdFRtVUE3bU1hVzRCRF94UUNCUjZCYjQwVkVfSmtwRDFhMWpJTjVvRER4blFrWEZRamFPSy1YR0NYclhYVl9CN3RIczd6LTF0dndaSmJzUHNyVWFvRkRfYzNjZy1jTDN5NVpBZS15TmowWFFaU0t5c1BhdGtSSnFicWc1alh4cTdIbldNZFZHakJ4amF2a2xNQ2tZemhxZWhjal9WTW9DSk56VEh6NDlGOFg1YVp5czkzd3dxckNDdGJmTUozX28?oc=5",
-      "source": "Benzinga",
-      "published": "2026-11-30 10:31 UTC"
+      "title": "The Stock Market Is Signaling a Warning for Just the 5th Time This Century, and History Is Crystal Clear About What Happens Next for Stocks - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQXhNcTJCcVlYVHU5amVaamxmbG0xV3FmY2E1emdpX3M3OGpwdEw2SWFsTWxXNmxJX01aWDhTWEpoWnJHYmdHWWd3RGZSWlVqVy1uZHZpWWFBd2dZOEJDZ0JuSzY0RkVFYWhieEVzZThQQnN3d19DVk96cmdJZ1hsMFhWZmIyamxpTUkzY01NZWhPNHQ1WjUydk45NU1UOVBtcnFSRm5OMC1BcTFQbEZydWQxeUhvRHkteW1BSUlBbm1FTW1pa2NmQVA4SjVuSFNlYVJoLUp1M08xQUlqdFptOENTZExYaGFMME1RdC1oUWdHMmJfckc1NXJSem5pdUJ6TUNDb0lSbkQyQ3lxZHc?oc=5",
+      "source": "The Motley Fool",
+      "published": "2026-12-01 11:15 UTC"
+    },
+    {
+      "title": "S&P 500 & Nasdaq Forecast 2027: BlackRock Turns Bullish on US Stocks - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHVucHFVRWFtUDI0b0xRaUQtb3BkRDg1WnBMN0hqWTUyaDVHNHFGVFVOdDZfUEhsa1IwT0pOYzlmZUx4UURrQ25Xb0NIRDZpZW5YWU0ydjhCb2lvZEQzRlhselpLNW1ub0xqZVZnQ19OSElZdE50UjhLZUQ0czduWDJqU01yMnBXR2tmZjZMRGFFdFFWa1BrSk0tT3dIZ282MnlXcw?oc=5",
+      "source": "Coinpaper",
+      "published": "2026-12-01 22:13 UTC"
+    },
+    {
+      "title": "Nasdaq Futures Rise 0.33% Today as AI Stocks Lead Wall Street Recovery Ahead of US Jobs Report - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcEpqb19fQzU5eEExSXZnN2JtYWgwcGN0OXNEel9pbGQ3Qlg3alhHOVR1OC1sLXkwTzIzNThXbzk0SGFDNlRjQU52MENzYkJLcUM5ZVBIem9ReHFRUkpEYUw5V1h3T3QzeVFwRW5Ua0NYbzVaLU9sRDhXNmdYQkY1OEpGTlpOd0FmVWNsaWVnQ0dZc3o0QU9hamV4WmczNk1kZHQtX1JkZnRJczRJc0ZCRUdCTDZUcFBud2FxN2dHbFhEMzk2bFBB?oc=5",
+      "source": "Kotak Neo",
+      "published": "2026-12-01 07:49 UTC"
+    },
+    {
+      "title": "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008 - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQem1UaFEteFkxeU5yVS1ZMXJGTG9lbENZcXMtbXpJU1N0dFlkc05VbFhuU0lhMUxCYThKM0VVRWJVYXlSbWpyXzBydVVQVTZXV2U3UW9iTmZiYmFnOVhqeGFLcjBMeFhkam53RWJ3M1kzT2lZTENnLXloQUlaR281aEx5QlVKVncteVp1M09ES1h1TzdNc05xaGkwc0thakQ2bS0yT0pkX3FhRk8wRDQ2TWc5MWZ5RzY2c3dlYTBzcTB5MUg2d01SbXV5Y2hycTFjN1JnN2JhV0RuS2lFQWYzejZmRm5YazhNMnZLVFg1Vk80ZG1QMVVyMm1nXy1FSlI2LVFYeXY0OTh6TGo4NUE?oc=5",
+      "source": "The Globe and Mail",
+      "published": "2026-11-30 23:07 UTC"
+    },
+    {
+      "title": "Nasdaq Rises for Third Day, Philadelphia Semiconductor Index Surges 4.7% Led by Chip Stocks; Anthropic Gains Another 4% - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeG96QWhIeUFlcmhPODg1b0NxWDNUNTFVWU9lbUJGSnMtWGRNdWxQYjVvaGlBLUhiUHNrcnNzUnlqVlNDWFdPdW9zTWtDZjVZRXdYVmRQZWtFd3hpVFNNdlZIYU5UcTQ3cFRqS3VKXzJEVjJsSnhUeUo5aGdaVDRSTTF1M3JrQTNXcmFUWEtsejRhN0ZhUkFsT0VFclVLTURnRFRucjVXazVkWUV0TmZsemJYRU1Hd0VjMEJ5UHhiY2VrRmEzWVpfci1JUndlM09FWW1v?oc=5",
+      "source": "TradingKey",
+      "published": "2026-12-01 21:20 UTC"
+    },
+    {
+      "title": "Stock Market Today: S&P 500 & Nasdaq Rally as Nvidia Gains Over 3% - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0hZanZ6Y2F6QWZJQTlval8tZXZkWjVyTUJaZUIza1owS1ZHWndFWmljYVdubjkxWGtETGVPRXBRSkZTYm95RDRmVVJBT2ZxNVdST01uZUVfYk92ZlY1dTJXT1ZXZ2JPY0NxVDlsVm9vMHZMZU4xckhtbURBSnpWTVJNTzBmeTFDd3FpaE5HYVhwNE1nMnQtak1OazJoWEU?oc=5",
+      "source": "Coinpaper",
+      "published": "2026-12-01 17:43 UTC"
     },
     {
       "title": "Nasdaq and S&P 500 Futures Advance as AI Stocks Recover Ahead of US Employment Data: Wall Street - Yahoo Finance",
@@ -2992,100 +3022,70 @@
       "published": "2026-11-30 14:23 UTC"
     },
     {
-      "title": "Global Stocks Rise as AI Trade Extends Comeback: Markets Wrap - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5",
-      "source": "Bloomberg.com",
-      "published": "2026-11-29 08:00 UTC"
+      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq. - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTUJKMzBteDRKZE9iZXBfendWUFJJZ2NwVEZ2di1vRTNNaG85T0tWUHU4dlNmelJxZXpxQXRwTVJVSnZVdGNvaENIUmJsNmpzcE5UUHFQa3BNcHVoUzlTa0ZjcENJdW1zMTMzeTg1NXFnTUo5Q19KbzhfNFphWnZyT3Q1ZDZXLXVwcWxmTG1BcGtCOFl4SVVwWlp5SUR6Q3VVUlUxQnM2WEFKTTlvOURVVUdYWi1KVFQ2OVdDZ2s0VQ?oc=5",
+      "source": "MarketWatch",
+      "published": "2026-11-30 22:29 UTC"
     },
     {
-      "title": "Bitcoin misses tech rally as Anthropic reclaims $100 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdmZ2UXNub1BvZHVxaGhiVkxQS2VMTHI3eThwUXl0djhuT05JLXFPVTByVjh4VkR2Yzl3NTUwdHhqdkVPcTV5UDJoUHk1OENiVlFWcFUzbE8xMkpZS1E2UUJQekJXVTFlYzVHQnJ0MlFaa3h6N3NrYk1ENlRpYzFHN0hfSGhFYVp4ODVIWEp0cmE3QzBuaXNWQTk0V2Q1TGVjUXZMY01kNmJLOWdVczREckU3STBMZw?oc=5",
-      "source": "TradingView",
-      "published": "2026-11-30 17:12 UTC"
+      "title": "Stock Market Today: S&P 500 & Nasdaq Rally as Nvidia Gains Over 3% - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ2dpOVljU05hdUVGV0FKZWgweXVQUHNqcVNYVXNFN3U2ZjJySkhUbUgwWFNpUHZHSlpXR1VxWmFjMzVCTWhOUXBUU0JHTzB3bXN1UUJmeUFUUTRRZ1o2bkxzRHpKN1F5NkZTZC1PNEdvQjZtcFhZcGdfQTVqU25zaXd6bFFoU3FGMjdqeTItbm5hTGp3UGE5LUdXUWNOV1hxUkRSSEloMFNybW9Y?oc=5",
+      "source": "CryptoRank",
+      "published": "2026-12-01 18:03 UTC"
     },
     {
-      "title": "U.S. stocks close | Plunged 5.28%! The Nasdaq turned lower for the year, and the VIX rose above 35; the Philadelphia Semiconductor Index tumbled 11%, and NVIDIA posted its seventh consecutive weekly decline after hitting a record high; gold narrowly held - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT3FLemNQRENoOW5qTHM2Zk1sbmZod3B0cnF5WkxVT2xNUnZuZzJHUnBjbGJHbDdXeWIyNkRIWUZiRGtYRlZDMjUzaGh3Q0pjem5GRHJvWW5GRTc2LWdZdVF1UVlMaTUwdy14OVN0aGlmUnhsc3ZjUllFRXlKSU1LX2NNRVdza3VaVHZ5UXhRVEdRQlp2a0dTWWVlQQ?oc=5",
-      "source": "富途牛牛",
-      "published": "2026-11-29 18:07 UTC"
+      "title": "AI Stocks Rebound Pushes Nasdaq Up 1.45% - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUVNhaTJ5T1ZaNlVpdTQwVWxzQ0FaUFVaT0JwVFp3azNtdFk3eDFDTzBPRjFJM3F3QUJfckJTSFNCWllVMUdER3pvSFJHZC1DVFl1UGtqMGhwRXhObXdTWWozWEphUWkxejFRbnBJR2l0aTRicWxNWnFqS3o5QTVGdVpFQmMxdHBqX3kwckVB?oc=5",
+      "source": "조선일보",
+      "published": "2026-11-30 23:49 UTC"
     },
     {
-      "title": "FTSE 100 Edges Lower as Vistry Shares Collapse 75% and Housing Stocks Tumble - Share Talk",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSE9oWU5LNjExeGFqZXU1T3FJYzY1bmRjcGdyWklPb1pYNXlFdlZ0LUJVSzBJa1M2U05FZnFWMVRMYS0xOGJuUEVEYlJtVG9nanlUdFlLbEJEc3dtYjBBU0ZqYmRWUTMtNmx5Y0xRSTVTcG5EbEFsaTcyb2d3QjBOUzJRZGpXX1k0UXBmZGhQLTM3NFlSbVhnWTNmTVVPMkVkMXZNZHlR?oc=5",
-      "source": "Share Talk",
-      "published": "2026-11-30 17:31 UTC"
+      "title": "Can Trump Save the Stock Market While the Fed Keeps Raising Interest Rates? - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNDhTNG1sN1NnQzJQYkZPZ1NOSG1ZT1FoSnl0OGZHQkNaN3RyVVdQdnRYYjE3eGNQRGYzOFlhaHUyOXlvTERMY21IOWd5ZS1kSllDRFNQWEN1eHhlYkJ1MzVEbkNTWE1udzY0akc5SGR5bE5TSWRmRFNpYzAzaUw3cEZPQlo3WFpfYnExOTBvaVkyVEpmc29jNW9mc19WTS1iemxDOA?oc=5",
+      "source": "Coinpaper",
+      "published": "2026-12-01 14:18 UTC"
     },
     {
-      "title": "Fed rate hike uncertainty weighs on S&P 500, NASDAQ amid market declines - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDgzUDZZdERUb2tnU3RIOUVJZzRPUzV4YTN2OWJuaF9CdkJ6N2JNMVlEWjhKQUEtcXliSjAweUd2aFdtNkxoa0Z0SjZRNndIQ1JJNll0NVpTdUg3aHpvYmFRcFlWcUJHT2RrUlN4WHE5Q0xYOTBQa3J5WHZFWU51eTFPejBDVkZiVGE3ZFItR3RGUDRrdGdzOWN2Z2EyWlE?oc=5",
-      "source": "Crypto Briefing",
-      "published": "2026-11-29 14:05 UTC"
-    },
-    {
-      "title": "After U.S. Stocks Surge 5.6% in a Single Week, Nonfarm Payrolls and Jensen Huang's Congressional Testimony Take Center Stage - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11VTBvRWtXQldSZm5EVlAzdWNUY0VrTDE0NzE5ZjJfcnN6WUxucjcxM2xuWks1RFp1bEo4Wi1xTDJiaG83R1dISGlGd2ZpOWVxOEhuWWh0c0V5bnYzaUR6UDlxZ2JmYVFzNU9MTldOU19QYVlWMFE?oc=5",
+      "title": "US AI Stocks Rally for Second Straight Day; Nasdaq Gains 1.45%, Google Surges Over 7% to Lead, Nvidia Plunges More Than 25% in November - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EenBVLUh5d0FFVFZiTi1hZGJZM2VONDNSV2RKaEUzYnVpOWl2OHRlQnJINXJxeTZKeWlhRnRBSzZVWEZpX2JiV215STYxWFBIYjhVczE4Wi1aZTYxQUxLNGRvUkpYb29WbEpDOGZxTDZxcXg4VlE?oc=5",
       "source": "BigGo Finance",
-      "published": "2026-11-28 21:35 UTC"
+      "published": "2026-11-30 23:27 UTC"
     },
     {
-      "title": "Bitcoin investors told to keep one eye on Nasdaq - Financial Newswire",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOandQQ09FcHFOTGtmaGhGWnViOEl4MlZwV1pOY3gyTFp3aWNNbm9iaUVLMkc2WVoxQnQ0WmJCVkhfSGMzS1pxUi15NVM3OXpzWXV3WC1PdnF3SkgwQncxMWNrY0kxU2NLZkExSWlYQXVPOEtDaE5YbUJPZ0wyLW1HMy0xcFQza1RudUNyblBHelRlSmJtTHF5Vw?oc=5",
-      "source": "Financial Newswire",
-      "published": "2026-11-29 19:27 UTC"
+      "title": "AI Stocks and Tesla Gain as Nasdaq 100 Extends Its Recovery - www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV2hQVFBlOXZTYjBtM2c3cUxGdm9uUE5xNl9CUkl0ek92UkJmZWFnaXJod1o5VTc4M2RRSm5idnh2UFZQajhLckFqNlN0ZFQ4alZzNnhURVZHeVR0TW45WDlyYnE2aW9ELVhpdzJKZXdsbTFHRk9QMEtyOXlhVlFQc2hjR0h1bUNiVFJuY0FqNDI0TjJ0c1QzbHdZODFQaWIyYnQyZzBDRjhtOXVHY0RUaFR2TGVrdG5vMV95ZTBRUmpLZTl6Rmc?oc=5",
+      "source": "www.tmgm.com",
+      "published": "2026-11-30 22:28 UTC"
     },
     {
-      "title": "Can AI Travel Tools Keep Booking Holdings (NASDAQ:BKNG) Growing as Travel Demand Cools? - Kalkine Media",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMzRRUWpoYW04S3JaWlRlNXlRNEE3N0NLVzNWa0pMOFV5aTk1LVprSjd6cW1vMk9yWm9aMlVfZ2E4SVc4MHduQktKTTg2XzAyemluUEpqWWl5LUp2RllCR2x0eVdubDUyYzRDTV9Ubjc0d2hoVDNNa1ZhNkh0Wm1zWl9xTnNWZURnTU9aSmcweVVCdmtWSjVBSTNRSmxBSWlHek9yLV83NzlHdjZOOTRJUDFUR1UxRW80UGxzb0IxSmRxVXBtdUE?oc=5",
-      "source": "Kalkine Media",
-      "published": "2026-11-30 10:24 UTC"
+      "title": "AI stocks and Tesla lift Nasdaq 100 as rebound continues - www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcF81cXRQODZocEY1TEZxMzJlandSN3dEWjctNWhUVTlNWXJPbVJnU2gtdTlRaS15ZGNiN0k5dVktTWdFZ3hia21UNXFZT3lQc3FVSTUtSWVSMF9HYnJqVWFGNjdyQUV3RWNHWjJFV1lOTmJFMlpSMmtjRDFjNkxfZG9SRDAyM2J5dWJXaWYwOUhucG1ucHUzSTdIRVR4YlBEcnBFUE95ZENzVnRwY0hYREFSamZVOFJRQVpnOHVoVmt6WnRTakE?oc=5",
+      "source": "www.tmgm.com",
+      "published": "2026-11-30 22:54 UTC"
     },
     {
-      "title": "Fed Rate Hike Fears Pressure S&P 500 and Nasdaq - cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ldi1UMC1XeWZ2MVdtWENtSEp6TThUVHR3V282aWVWWkpKb0Jkem9CRUlEM0lhUjNhRVVSTjdfbnREQ0YwR2RpNzdUcV9zNWtTOTlTSnEweEhIWEFhSjJrRUtyTHFFYnJsX09vag?oc=5",
-      "source": "cwibc.co.id",
-      "published": "2026-11-29 17:49 UTC"
-    },
-    {
-      "title": "Fed Rate Uncertainty Pressures S&P 500 and Nasdaq - bsinews.id",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEMldUTDB3MGFxdzdqanFUbGxfdTJoY0FMWm92d1VreFJ1c2V5WFpCVTZ6Zno2dTMwRXpXVUhpRkg3SkJXQmpobnMxUWhlU3ZGOEVUWTRvQ0VhMGQtdkRnRUZJcGhMQQ?oc=5",
-      "source": "bsinews.id",
-      "published": "2026-11-29 17:47 UTC"
-    },
-    {
-      "title": "The Federal Reserve Just Exposed a Major Problem with the AI Boom. Is This the Knock-Out Punch Wall Street Feared? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnNmR0dVdHhzblNfR1pLQXd3bFY5azBva0NGcDZZbWpPNUl3RjRPOC1HS2Npdmgwb2djZE9ZcF9hcmoxZUl4QjFTX0p3a0NtaXBGR29ac0xmaTMzUVRrTmhqVmppQm5kUXF1Y3NJRWJoZjluUERzMklXYkxGeWFFQTl1VFFTd3NmaDNhdUNHOXNJejRXU0c0cVg5NEFwTDg?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-11-29 10:43 UTC"
-    },
-    {
-      "title": "Seagate Stock Jumps 10% as Nasdaq Leads Wall Street Higher - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb19ONGRKbWxCTGhRM1FGdlJLbGZaQ3JDVzB5MndYRXFqRkZOeFpJV2hpZTVkMGV4RkRDc0pXVHhuaktib2E0clNnOFg4T1RzSzZtXzZUTFlnbGFwNlFncFVndVJvYkE4UlJDckZKeS1lVUowd0xyYjVHWllaQzk5LVdiZFh2c2hHNmhBZC01R2JIbEExanNvXzJjcmd1dGVQeHc2M3d4T0VCTGJtZ3RTMWdPclhwd1Fs?oc=5",
+      "title": "Nasdaq rises as AI stocks recover, but Wall Street remains set for November losses - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNWtSLVBJUTVIdG5SWWo3WWdIMFFaNmJXbnFDRFl3djZsNV9VbS1XNF9IZWQ1SC1MNHN4cFdxVlZncVpURjNjSGdBZFlmdmozcExrX19qWmlacW5UN2w5VlI4WGlxcHRtUmhqaHA0VkpNT2JFRnpaMVVGbjRzLTFCZUFSMmFpdkx4M19VV2VtY29SSllDMVNUbkxNSDNfRzJOcU5EOTB3aDZkZ283RUExTkNKMzYtMEFwVEhNbGFuT3JCOVBRcnAzNTJBNHVpZU8wRXI4TQ?oc=5",
       "source": "TradingView",
-      "published": "2026-11-30 17:43 UTC"
+      "published": "2026-11-30 14:42 UTC"
     },
     {
-      "title": "AI trade’s wild November ride batters Nasdaq - KELO-AM",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPMlNzQnI3M1M5SFItdDFRaXlIWEJuaW8tX254V1AwSGhSV0ZDLTY4OW11QUI1U3hMY0UzWU5GdzZnRjh0ZjJ1VW5IZTd2RVA2X1JCNXh0SkhGaVlaRE50RHFxdDJSQlRoVnhJbV9BYVk1TVY5TzZCRUVGQlU?oc=5",
-      "source": "KELO-AM",
-      "published": "2026-11-30 17:50 UTC"
-    },
-    {
-      "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNLWF5VVVlSlhsRnhFR0ZEQ0lUOE52N29TVDdsdTdlMHowX1FsOHBYYUhsTy1MbGUwdkpWaXdWYjFzVmZOZnpGbmctMDhLamJuVGctdmFLaC1zb3A5UVJGRXpSaE0zd1hwXzdDN1BhdTkzQUpETmNxQkwtMEtoRWdjeTBUNTNkYW1ud0NTSU5lS0hKM2xFcmVVX0RaMkV6TDJkNTBvdE9mZGZyRkxyT1daQkJtbnR1RmtoZmlrby1XV3NhdzBCdkZpWk8wTVZZcmhvOXhEU0R4RW5IODZRZTR5RHhBNFJjZldpVlpDc3dQUzVpdW9lc29IUVFxUDdfamI4?oc=5",
-      "source": "The Motley Fool",
-      "published": "2026-11-28 23:33 UTC"
-    },
-    {
-      "title": "If you are an investor who saves a small amount every month even if you want to invest in S&P 50.. - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54RWY1T3laNTlOZHFRSnM5WjlNSlFQN2NtMF9vNjhDMHYyZkZHaUM3Rkh3bGRGeVVUREw2dUQ4UlY4RmtrYXlMcktmcjJ6MDQ?oc=5",
-      "source": "매일경제",
-      "published": "2026-11-30 04:31 UTC"
-    },
-    {
-      "title": "S&P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdUFHdGNqdzFVRko1OTUtVVJ0OHVtYzhNX0ZzbHpFdWhMV1pxS2pCMEdYQ0VtLThvaldwZU45OVJTVHBYZ2MxMEJOeFl1Sks1Vk9uZHBJTGs4dVVBQ1JNdU1GWUVfVkNkU1VTSW1Yc2RjSE5tMGc?oc=5",
+      "title": "Nasdaq Rebounds 1.45% as Dip Buyers Return to AI Stocks; Anthropic Surges 16% - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zYnBES0NRREJjMmxzWFVIMG54SEJJYkhOYS1weDJWcnhKNjBOSlJ5NmszRDlyQTJfRWpMTkI2WDNCX0dnTmtRa0pjVEJlZ1J1bjFIUWJQY2NHNDhzNDVPRW8weVQxVmNJX095OFFQU0d4VFp0bmc?oc=5",
       "source": "BigGo Finance",
-      "published": "2026-11-29 18:05 UTC"
+      "published": "2026-11-30 22:35 UTC"
+    },
+    {
+      "title": "Why Plug Power (NASDAQ:PLUG) Fell on the Nasdaq Composite as Other Fuel-Cell Stocks Rallied - kalkine.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS3NsdU4xcHNZYkhxRTBHR2ZtVktGQ09PVEtvWHRRTGl3OVJidmkySGdQX2k2Z3hEcXZkdlNpZlA1N3lua1gyOXUzaHdRdVA4bzFpdENtRG5WQ1otOFJ4LXFLVHAyODFaR1R5R1BWZDRvdEg1VlduY0FkaHV3WVdKM1U5WDlWeGpKTU1aOFI2czNiVUtOaWNaWDBMMFd6UjN1ODBDLTh3RzRkYXJVYnFEaEd0SnZ4Y3BGeDJCZg?oc=5",
+      "source": "kalkine.com",
+      "published": "2026-12-01 11:40 UTC"
+    },
+    {
+      "title": "Nasdaq 100 builds on rebound as Tesla and AI stocks advance - www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZWJEWU83SnJMSVp3dG56MkZ6UDZuMGRhd0JwYVdlSmU2dnR1MGlXSzVjV0RZbkEwTjhxMS0yd193QTZtVks1M3FNal91aDFtbnkxSUt5RTJ6ODlFM2dMNHo4VDkxMkJEU3FWU2Nka3BCUnVUY1ZVSko3SXBoeEh1enlld0owc2V5RExJT2FLb09lM0tFRTdUQm5ZN0R0bFJqWTE1VHZZem1TaDRjTW9YTDNDb1IwSEVwbXYtaVJSOW9HbFk?oc=5",
+      "source": "www.tmgm.com",
+      "published": "2026-11-30 23:48 UTC"
     }
   ],
   "errors": []
