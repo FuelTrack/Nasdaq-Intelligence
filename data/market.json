@@ -1,15 +1,11 @@
 {
-  "updated": "2026-12-07T20:37:04.090399+00:00",
+  "updated": "2026-12-08T19:24:02.108287+00:00",
   "prices": {
     "QQQ": {
-      "close": 642.635,
-      "date": "2026-12-07",
-      "change_pct": -1.8,
+      "close": 650.0,
+      "date": "2026-12-08",
+      "change_pct": 0.91,
       "history": [
-        {
-          "date": "2026-09-14",
-          "close": 709.18
-        },
         {
           "date": "2026-09-15",
           "close": 704.54
@@ -244,19 +240,19 @@
         },
         {
           "date": "2026-12-07",
-          "close": 642.635
+          "close": 644.16
+        },
+        {
+          "date": "2026-12-08",
+          "close": 650.0
         }
       ]
     },
     "AAPL": {
-      "close": 348.115,
-      "date": "2026-12-07",
-      "change_pct": 0.65,
+      "close": 352.625,
+      "date": "2026-12-08",
+      "change_pct": 0.91,
       "history": [
-        {
-          "date": "2026-09-14",
-          "close": 333.08
-        },
         {
           "date": "2026-09-15",
           "close": 331.34
@@ -491,19 +487,19 @@
         },
         {
           "date": "2026-12-07",
-          "close": 348.115
+          "close": 349.46
+        },
+        {
+          "date": "2026-12-08",
+          "close": 352.625
         }
       ]
     },
     "MSFT": {
-      "close": 456.29,
-      "date": "2026-12-07",
-      "change_pct": 1.4,
+      "close": 475.815,
+      "date": "2026-12-08",
+      "change_pct": 3.76,
       "history": [
-        {
-          "date": "2026-09-14",
-          "close": 505.41
-        },
         {
           "date": "2026-09-15",
           "close": 497.12
@@ -738,19 +734,19 @@
         },
         {
           "date": "2026-12-07",
-          "close": 456.29
+          "close": 458.57
+        },
+        {
+          "date": "2026-12-08",
+          "close": 475.815
         }
       ]
     },
     "NVDA": {
-      "close": 129.735,
-      "date": "2026-12-07",
-      "change_pct": -6.54,
+      "close": 131.5226,
+      "date": "2026-12-08",
+      "change_pct": 0.5,
       "history": [
-        {
-          "date": "2026-09-14",
-          "close": 210.96
-        },
         {
           "date": "2026-09-15",
           "close": 212.17
@@ -985,19 +981,19 @@
         },
         {
           "date": "2026-12-07",
-          "close": 129.735
+          "close": 130.87
+        },
+        {
+          "date": "2026-12-08",
+          "close": 131.5226
         }
       ]
     },
     "AMZN": {
-      "close": 254.28,
-      "date": "2026-12-07",
-      "change_pct": -0.09,
+      "close": 259.94,
+      "date": "2026-12-08",
+      "change_pct": 1.83,
       "history": [
-        {
-          "date": "2026-09-14",
-          "close": 253.54
-        },
         {
           "date": "2026-09-15",
           "close": 248.42
@@ -1232,19 +1228,19 @@
         },
         {
           "date": "2026-12-07",
-          "close": 254.28
+          "close": 255.26
+        },
+        {
+          "date": "2026-12-08",
+          "close": 259.94
         }
       ]
     },
     "GOOGL": {
-      "close": 287.82,
-      "date": "2026-12-07",
-      "change_pct": 0.85,
+      "close": 286.62,
+      "date": "2026-12-08",
+      "change_pct": -0.39,
       "history": [
-        {
-          "date": "2026-09-14",
-          "close": 349.39
-        },
         {
           "date": "2026-09-15",
           "close": 344.98
@@ -1479,19 +1475,19 @@
         },
         {
           "date": "2026-12-07",
-          "close": 287.82
+          "close": 287.75
+        },
+        {
+          "date": "2026-12-08",
+          "close": 286.62
         }
       ]
     },
     "META": {
-      "close": 650.47,
-      "date": "2026-12-07",
-      "change_pct": 3.96,
+      "close": 663.82,
+      "date": "2026-12-08",
+      "change_pct": 2.03,
       "history": [
-        {
-          "date": "2026-09-14",
-          "close": 665.6
-        },
         {
           "date": "2026-09-15",
           "close": 670.24
@@ -1726,19 +1722,19 @@
         },
         {
           "date": "2026-12-07",
-          "close": 650.47
+          "close": 650.6
+        },
+        {
+          "date": "2026-12-08",
+          "close": 663.82
         }
       ]
     },
     "TSLA": {
-      "close": 369.18,
-      "date": "2026-12-07",
-      "change_pct": -10.1,
+      "close": 361.91,
+      "date": "2026-12-08",
+      "change_pct": -1.69,
       "history": [
-        {
-          "date": "2026-09-14",
-          "close": 358.97
-        },
         {
           "date": "2026-09-15",
           "close": 356.58
@@ -1973,19 +1969,19 @@
         },
         {
           "date": "2026-12-07",
-          "close": 369.18
+          "close": 368.12
+        },
+        {
+          "date": "2026-12-08",
+          "close": 361.91
         }
       ]
     },
     "AVGO": {
-      "close": 308.655,
-      "date": "2026-12-07",
-      "change_pct": -2.69,
+      "close": 309.79,
+      "date": "2026-12-08",
+      "change_pct": -0.14,
       "history": [
-        {
-          "date": "2026-09-14",
-          "close": 344.72
-        },
         {
           "date": "2026-09-15",
           "close": 339.27
@@ -2220,19 +2216,19 @@
         },
         {
           "date": "2026-12-07",
-          "close": 308.655
+          "close": 310.22
+        },
+        {
+          "date": "2026-12-08",
+          "close": 309.79
         }
       ]
     },
     "AMD": {
-      "close": 426.38,
-      "date": "2026-12-07",
-      "change_pct": -5.49,
+      "close": 420.94,
+      "date": "2026-12-08",
+      "change_pct": -1.81,
       "history": [
-        {
-          "date": "2026-09-14",
-          "close": 493.41
-        },
         {
           "date": "2026-09-15",
           "close": 504.2
@@ -2467,19 +2463,19 @@
         },
         {
           "date": "2026-12-07",
-          "close": 426.38
+          "close": 428.69
+        },
+        {
+          "date": "2026-12-08",
+          "close": 420.94
         }
       ]
     },
     "NFLX": {
-      "close": 59.38,
-      "date": "2026-12-07",
-      "change_pct": 2.41,
+      "close": 59.488,
+      "date": "2026-12-08",
+      "change_pct": 0.86,
       "history": [
-        {
-          "date": "2026-09-14",
-          "close": 80.32
-        },
         {
           "date": "2026-09-15",
           "close": 77.9
@@ -2714,19 +2710,19 @@
         },
         {
           "date": "2026-12-07",
-          "close": 59.38
+          "close": 58.98
+        },
+        {
+          "date": "2026-12-08",
+          "close": 59.488
         }
       ]
     },
     "COST": {
-      "close": 1097.26,
-      "date": "2026-12-07",
-      "change_pct": -0.7,
+      "close": 1084.97,
+      "date": "2026-12-08",
+      "change_pct": -1.07,
       "history": [
-        {
-          "date": "2026-09-14",
-          "close": 918.91
-        },
         {
           "date": "2026-09-15",
           "close": 901.35
@@ -2961,12 +2957,46 @@
         },
         {
           "date": "2026-12-07",
-          "close": 1097.26
+          "close": 1096.73
+        },
+        {
+          "date": "2026-12-08",
+          "close": 1084.97
         }
       ]
     }
   },
   "news": [
+    {
+      "title": "U.S. Stocks Swing Back To The Downside After Early Downturn - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQkpycXJ2cGxRMDJCTnZHZGktQVFXN0s5Tk5aNkZMMFJ1M2NJQ2xkN1hIdjBJWG4wOWJ1MlV0eHo0bjd2blFKN3NkSHRSSENiRzJfMm1XZG9EQ1I3Tk00aFF3V2huZGpkNVFxRWxqTEFSeHAxX2VQUm5DVlotbVM5R2pBVGJ6QjRuamc?oc=5",
+      "source": "Nasdaq",
+      "published": "2026-12-08 18:33 UTC"
+    },
+    {
+      "title": "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-08 01:17 UTC"
+    },
+    {
+      "title": "Wall Street drops as AI growth worries mount, Tesla tumbles - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjB4NjVCSXFTQ3pTd0VQajVSN0dBVERLZm1WTDZXRHQ1UHpGXzZIVWdSek13NFJ6OUw3ek03RU84dkFYWVhXX094S2xDakh5Z0RVNE84NV9hTFBSb1ZlOHNSTUxKb2tJVGVETzMtYzJhb0ZJOUdjTEtFZEhQek0wQnVldTBoYlFWSklnSGRVZUc5MzBiMWxjNHBB?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07 21:52 UTC"
+    },
+    {
+      "title": "TSX Pares Early Gains, Flat At Noon; Tech Stocks Find Support - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMS1qOEdXV0hlcmlBVjNCZC1hV0pGNkhPMUpzMEx0ZkNjMzFpV2FFcmtaWDNFVmVqaFM4bTFPSExWYThlUlZqNXkyR0c2alVDdkRBRXdFV3Z2dnFnaDlqTFJIMkNlcUZuWnV1OE9iQVpySlNiQVpCN1ZvYzNwUU1pTWR0SDFZYnlacEVoTHlKSmIzZw?oc=5",
+      "source": "Nasdaq",
+      "published": "2026-12-08 17:09 UTC"
+    },
+    {
+      "title": "Stock Market Today: S&P 500 and Nasdaq Rise After Two-Day AI Stock Selloff - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeHRhTjV5VzludC1TZms3X3JDcHVNN3NlMFc0TnFwRkJhSGJPN2R5ZlBfUmRSNHBYMmhCTm1MZVo0dFZpSUZSV3hwLU9GZjFxSjdVQk1sczFIb0RYcVBNdThJTkVKOTBpSlB1MzdseHdZOXYxQVVmcmNjMGt3YUExTDE3emdTdnN6YWx2OUQzZE9QRkxmeWNwOEdNWGs5V2FXWXJEcERnNno?oc=5",
+      "source": "Coinpaper",
+      "published": "2026-12-08 15:43 UTC"
+    },
     {
       "title": "S&P 500, Nasdaq fall as AI stocks slide ahead of Fed meeting - The Journal Record",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON3NUWjBXTDBPWDlDcFRUNUtpWUh4LURtNk5tOUh3dzhJdGQtYjVIT0dqMEF5TEVQWmpnTndLbzdNdzJPSmxLZUFUZGh5WjE2c1Ryelc5encyaVRuLTNpVkhVWWU3dmVPaF9leHBSM2RIWUUwWFFMOTBvaHF6ZWZreWRiQng2RUtUNW1YUkllTkhlT1FIYktSRUM2b081MnlxY2RZbA?oc=5",
@@ -2974,10 +3004,34 @@
       "published": "2026-12-07 16:16 UTC"
     },
     {
-      "title": "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-07 19:58 UTC"
+      "title": "Stock market today: Dow, S&P 500, Nasdaq move higher as chip stocks recover, Fed meeting looms - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GazhZZnpWYzhSR2lfZy1ZTXMzMzVOUy1SZk1zSlNfVDlzeUtma00wME9IWXVDTHdrcXRyaDFWenJOUkhsVHIyZUlycExjSTFzMlJhTFJxUUQyT3Y1aXFvc1JDRG1heFQ2NnRGNl9VZ0tzUzFsR29F?oc=5",
+      "source": "AOL.com",
+      "published": "2026-12-08 09:14 UTC"
+    },
+    {
+      "title": "4 High-Yield S&P 500 Dividend Stocks to Consider for 2027 - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNczV5b1pnWlh2V0doellZVnFZblVlaDR0OU0ybW9NRko1ak5vY2I5dXNlVmVLbWRsQ1VnMnllNzN0ZzJTZTdDWnFzc3Bwb0szT0trcTdxbDJoZFlzV2dGTVN0OWJFQXQ1Nmh1OXhCbU9xclNFdUlqeUJ6ZjRqdy05WW0yLXgwUDFI?oc=5",
+      "source": "Nasdaq",
+      "published": "2026-12-08 14:42 UTC"
+    },
+    {
+      "title": "Follow the Leaders: Buy 5 Stocks Showing Relative Price Strength - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWmpIa0xfUzFycDdHOHhIUGFWU2ZuNXdQblNrUDdxTl94OGVvLS0weExkSWVGSUozcUxhcE9wTV82YU9KMlZpclotRTdGQ1VvZWs1Ry1FQ0diSFBRTTlGMmVwWDR3SjJWRDlUczNWZ2dOZ25RTUEyY29TcnlRTjdnTVVTZ2o3WjltOTA5RVU4ZzR0ZHZ6ZHc?oc=5",
+      "source": "Nasdaq",
+      "published": "2026-12-07 13:04 UTC"
+    },
+    {
+      "title": "Action-Packed Week Brings Inflation Data, Fed Hike: Stocks to Watch - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclV2VTNxNGx4TElOUlFBem9WdDZpdzZUMkRvQXE5RjlGVU84M2VIQXlBQmE3djNIaUtveXYtTk9Za0w0UnJtR1JDU3RyV0ZfY010VVhJNjlnaVREajlVSWZraVlIY2wzQUxhc05KMDJzNGtGcm9uSDNHd0syYm5UWEFLSENpVHlLd2V5aFIzN1ZkeWJ2b3UyTXlR?oc=5",
+      "source": "Nasdaq",
+      "published": "2026-12-07 13:45 UTC"
+    },
+    {
+      "title": "U.S. Stocks Move Sharply Lower As Tesla, Nvidia Plunge - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdzZkVlRlQzMtSUZqWThmYWRqNXBHY0xrRmhudk9ZcDBaRHdwcWZIb3RfSXExRFVZUHQ1Z0d0eDVORGNfeWtOUjJqU2Y0WXVZalZheG1meUZyaTRHREg5S0ZoZUhtWC1qM0NCaTl3N3A4V1pQanRVUjRxOUhRMHNUbUpGN3NYVFk?oc=5",
+      "source": "Nasdaq",
+      "published": "2026-12-07 21:18 UTC"
     },
     {
       "title": "Indian Shares End Higher Led By IT Stocks - Nasdaq",
@@ -2986,28 +3040,10 @@
       "published": "2026-12-07 10:33 UTC"
     },
     {
-      "title": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSnk2X0hPempkWVFGcWtha3pTX0l1X2xTcTlDQWlMVG9zU2o1ZmRfcGtWYmEwZ25MblhXUlNhXzBDeVRSYkpVZTEwejBYejg5cm5kZ2NOREJaazM5R2FrMHJ2RzJtSWN6dU5IaGdRcXlpY0NTRFZYd2tzT2tKcE9CX0RqTlBET3FTRlNvNzM3dF9MaXZCVjBlYTF0amV6dlVuam1BRVBBV0owSVZoSXVmYnJkd0tkQXhhWVJpaGMxenZYMDdaVWFvR0Q1bjVEN2RnVnNNUTJfZkdFUWtKR1J5S0g0RkJuTDluQlpZcnZuVGl1Rk9yMkF2aTdqU0xRVnYwZTlR?oc=5",
-      "source": "The Motley Fool",
-      "published": "2026-12-07 17:24 UTC"
-    },
-    {
-      "title": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQQlRaMlNmTzdHN1l1d0tHMzdOMUFaWlA4eFU1SmF6T281U09sU0RsdU9JUlpONm9sNy1wMm14amNYTjVxNnBqMDVlZS1FUDNvZlMteG0zaFU4bkNlTGdnMk5uaWNkT3ZTNDB1cmdtbTB5UWVpSS0wbEh1RkxKRXFnTVZNYzY3ZVJvMjRnNkc4d1JEX2V0MXVTSkRub3JxQUxuRVF6RWZmaWNrei1HR1FocEJ2Ym5JMVQwWkRvbWgwMGVUOHA4SUh2anE4azMtU1ptWlpGX0xkMTZIOFdCOTlCUGxLRzdZT0hfRElTRllHbGY5TGpwSUlCWEhMWWZ0SlFWUjFOakdzVXFqSzQ3bEtEcmlBUVZtWUl4WW5hNFFiR2JrNEhieHc?oc=5",
-      "source": "The Globe and Mail",
-      "published": "2026-12-07 17:45 UTC"
-    },
-    {
-      "title": "Nasdaq falls 1.5% as Tesla and Nvidia extend losses ahead of Fed decision - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMHFZR0tBTWRLdExQQ29mR0R5U3gwVk03U2VMcFVFa0xqdlhGMkN1LVFTVXBlTmNyWEFibUNmc21RS240azE5NWh4aUhaZlRLUmszc3J6V3YzLW1XUmxUdzZiU0pDdW1JSkJNa2lJM05MYTVpWXpXSFJJc2VjSVZTOEpqX09hSnVUckNtRXZJbVF4VXNZRnV1THBhWGEwQlJ3ZDBlTVJoOUgtR0k3bnVTc3Q1ZjFCbE15aXNhUUNyRWpZd1VTRl9TSw?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-07 14:44 UTC"
-    },
-    {
-      "title": "US stocks today: Nasdaq falls 1% at open as AI jitters linger; Tesla drops - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaHlTT1pxenk3d25kSTUxTmR1V0NhYlNWNkNqT0ZuYnQ1U0Q2emdPOV9SUkU3ck5HR0d5Z2dyWUo2WmthR1RCd295cm9ZdHdzWnJwdEd5QjhBVUxzWGZwTERYa0c1Z1k0VUtvM2JrbFZYOVhsUTNpSXQ1UXNZdy1nSG9kdHNxcnh6VHhEZlVtV1ZuVGRCM1Q3bXJmOVlwb19wenZSYk9SeU1BQzNlWWRtMjVFY1p4WWkyQXhxOThEVDRQNTZBNGlLM1V5UVVEMWFrUHcyT3lERmJrTmNlR3lIQzBiWWJhcWx6YkdUZGc0eVdpUUtSOTVoSmd4ZDZubjjSAfgBQVVfeXFMTno0Y3RuV0gtNldwcE1FN0NjNEtXdHdtSWhFLVJUei14TURzakRmeUs2bUV6TnhjaHJpN0lWUG5ZbWluU0d0Z3JkYi1PS0tGLXBsa2tFZzQ2ZVFSTlczN01VTkZ4R3Zna3VkQ0UyR1N5OG1RaEZ1Z01EaHNIdEcyVmZwQlR4V3lsUi1mTmJWOTRvVy1nN05nbERQSkFySGNNc1prUnZLdEpOTUpXTkZyeW1JS0JTeUdRYktWbHNDd3hDNkVmTEUxS3RnRkE5RXo4NHh5OGJhVVZ4SmpQWE9iaEZ4aEVpTXNaZWxYd2l5cEh3djJaU0w0dmM?oc=5",
-      "source": "The Economic Times",
-      "published": "2026-12-07 14:38 UTC"
+      "title": "Wall Street Futures Fall Sharply as Tesla and Nvidia Decline Ahead of Federal Reserve Rate Decision: Dow Jones, S&P, Nasdaq - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdjN5MWhaeVJ0cDg1N2xlWkJOUThvTHZYbWVGSUE3REpTN2ZCUnE3Rm9weG9Hd3ltcG9rdGNpQmxpZWZ6QnRXNXFPTXgzMGQwemhFd3pqNXhUOHlLY2QyVzczTHY2ejFsZDNwVHhkLURQOEtWY05QWHZNeUdZMG13bEhmWGlkYjZQcTJ2UnMyeVotM3A0cGpwWDA1X2Nsdw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07 14:17 UTC"
     },
     {
       "title": "German Stocks Slip On Weak Factory Orders Data - Nasdaq",
@@ -3016,10 +3052,10 @@
       "published": "2026-12-07 10:15 UTC"
     },
     {
-      "title": "Wall Street Futures Fall Sharply as Tesla and Nvidia Decline Ahead of Federal Reserve Rate Decision: Dow Jones, S&P, Nasdaq - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdjN5MWhaeVJ0cDg1N2xlWkJOUThvTHZYbWVGSUE3REpTN2ZCUnE3Rm9weG9Hd3ltcG9rdGNpQmxpZWZ6QnRXNXFPTXgzMGQwemhFd3pqNXhUOHlLY2QyVzczTHY2ejFsZDNwVHhkLURQOEtWY05QWHZNeUdZMG13bEhmWGlkYjZQcTJ2UnMyeVotM3A0cGpwWDA1X2Nsdw?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07 14:17 UTC"
+      "title": "Nasdaq extends losses, ends -1.5% as tech stocks' rout persists - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdW12YkI4NTlYMGlKM1RpV2lOdFdRdnJXRXZvV3k1cWRsWGRac21aOTZ3TnQzV3hSRG5DZ1dlOVZHeTFjTHVuelB0cFkxQndJbzd0TUd4RkFLTkl2TktCckVPV0RWbk9PUHRlbV9aMDc1SnRVN3RpUzVfV1NRcWRaV0ZuZThiUE1CVG9ySzBLZlRiWHZqLXREZzdiSF9vdw?oc=5",
+      "source": "Seeking Alpha",
+      "published": "2026-12-07 21:12 UTC"
     },
     {
       "title": "Nasdaq 100 Futures Drop 2.4% as Technology Shares Extend Losses Ahead of Fed Meeting: Dow Jones, S&P, Wall Street - Yahoo Finance UK",
@@ -3028,64 +3064,28 @@
       "published": "2026-12-07 14:17 UTC"
     },
     {
-      "title": "Market turmoil hits tech again as Nasdaq slides 1.3% and Tesla tumbles 12% - BNN Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUEFZNUttWGFYWTA1b3BadGhLQ2VlTUVKU0tYT1lVWExaOUo2YkZjcF9lQ0V4WWh2UUF3dkpHZmgwTEpvSGdzUWRXYUt6SFZNN0ZMbExKWjk5dXo2Ym9LWDNLTndXSlNqa3l4SWRNUUJKNnV5dzNJM0pSNVVZRHBTeEVsVGw1Z0djRHFaQnpSZHkxWVVGM0o0MFJYTVhlMlZSdzZtcXZlemQ0cGpfWGdnNkxhdDBZNUM0MmQzLUt0WVVuendkRHdr?oc=5",
-      "source": "BNN Bloomberg",
-      "published": "2026-12-07 15:15 UTC"
+      "title": "Stock Market Today: S&P 500, Nasdaq Fall as Tesla, Nvidia Sink - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQmZqd3Z4dThGUDQtYmFaT3U1WkQxOVM5WnVmOTBNeTg5UHJlTXRXTmZhclFCMjUzby1mRjFrajk2RTU4RjNib29JQ08zQjhNdC1HZEVoUUd0dW42VTBkcDBqZFJacXBkZVJ4Q3J6b09UeVpjM01FRF9fazhzQ0NhdDAtTGVkV282U04ycXl2NDdLUkhNX3c?oc=5",
+      "source": "Coinpaper",
+      "published": "2026-12-07 20:52 UTC"
     },
     {
-      "title": "Nasdaq drops more than 1%; U.S. stocks struggle as Tesla-SpaceX merger talks end - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZWN4SnRxV215MTA4WlNVOU9KQzN0NVFoOTcwbWdCYmF4WG1SWXNyVlJ5aUV6WUlUd3hUVWMwWU5RbVQ0cWx4WjNPWlpSay1XeTNwWUR1Y2lURXg3VTQwY09pU19sMkpLU1haYThJRTFReTE1eF9hTUxMTE16aTBGa1dCdVRCbTFLcWtnZi1mQTBJRTZnLXNXTzhIMnlSMXdCcnZpTVhpTG9weE12SGxtMnE3UU1rZXpIMEdlSXdvS2p0UWZfV3RJbW9xZnRBU3EyWVdhS2x5WQ?oc=5",
+      "title": "Nasdaq falls 1.5% as Tesla and Nvidia extend losses ahead of Fed decision - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMHFZR0tBTWRLdExQQ29mR0R5U3gwVk03U2VMcFVFa0xqdlhGMkN1LVFTVXBlTmNyWEFibUNmc21RS240azE5NWh4aUhaZlRLUmszc3J6V3YzLW1XUmxUdzZiU0pDdW1JSkJNa2lJM05MYTVpWXpXSFJJc2VjSVZTOEpqX09hSnVUckNtRXZJbVF4VXNZRnV1THBhWGEwQlJ3ZDBlTVJoOUgtR0k3bnVTc3Q1ZjFCbE15aXNhUUNyRWpZd1VTRl9TSw?oc=5",
       "source": "TradingView",
-      "published": "2026-12-07 14:56 UTC"
+      "published": "2026-12-07 14:44 UTC"
     },
     {
-      "title": "Asia stocks subdued amid AI, Fed rate concerns; Taiwan underperforms - Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVUlPNGxzUElGZ01yM0RmNzhwajk5Ri0tS0FFbE9KeVdTS3RqNzZVU0E2djZlQWlrd054M24zaTFOalFMWG9FNDRZY1c4MVpqM3l6X1BhVmxkSlZIMHc4TGhpRUtEdmNpbkwzbEpMMGdfQ0ktazJPeHRUV180d2JEcl9pV092OHQyS2dtcERiRkJYSXN0Q3IxSmVoRGRhU1NuUXAzTXBYNWNVVU9IbmtaTGhhNUY?oc=5",
-      "source": "Investing.com",
-      "published": "2026-12-07 06:41 UTC"
-    },
-    {
-      "title": "Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027. - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWGN0OUxWVmlYLVM0VGNlQlVmMDRTWjdjckYtUll5S2NCZTh4RjhMV2UyOGYtelhaTmJXVzNQeVA1bk4zYUdHSjYwSFN2T3NjY0d4VDZUWjR5WXYzcEYxMGZFOHYwX0hTZEY2b0tBT0M2SXI5NEZ6QWhEdjVQVnlDNi1LUzUzc3JqeEVQcVpiZW1BaDdZWF81aUJrRVJETWlDVHdxRWlRaGpSZE9wUnNJM196R3VEZDVvcVJvTFNPSm4zQ0JUWkhDaUFFZW9xNU5VRUJJUWdOS1MxNGdYX1hHWHVQa0dvSjFsQXFXSTJSVQ?oc=5",
+      "title": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQVU82TTc1YnoyemZDWnlIelgtQmtYeWRFTXhZYVloUWR6NHBSbTZTU20zcGptYUhXT0tTbE9Za0lUcFNEclRoVGRlekJXVVUtMG9GTzZEc3EzUi16V0kzMlc4YS0yNmcxRUZnalNJc3lSZ3BVazFEOFhPUERtbWxYQUZJWTNHckJVSXgwQy1ySHpfOG1UekRXZmFsZS1nOVVfWmRCQXF5em9CSlQxQkdfSHV3TjVQNkdsWjFRaFA0cFIwSkp3QW5hX2lUdFptdDd1Xzhtc21hbkhiSnJrZjUxR3dNVE11S1lBT0sybHNUWE15VGx0dzFfWFF4UHE2UlRNVTBLaXFhTDAzYzN3TVlDLTJzcUFaZi0wUUh3?oc=5",
       "source": "The Globe and Mail",
-      "published": "2026-12-07 10:14 UTC"
+      "published": "2026-12-07 17:49 UTC"
     },
     {
-      "title": "Why Did Beyond Meat (NASDAQ:BYND) Sizzle While Tech Stocks Burned on Friday? - kalkine.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVWRFaFdmM29XMEtxTmdPNGpnSVNWV2NmVW1TSkd3U2JKOUg0c0ZkTUdqY252NTFJNnA5M0I3Y0tKQktwR3NlQ1NUQ0tHMWVDMXJsbFVuaTVwWVUzdTBFUmh4djdWai1RNW5qVE5ZdnR4dVhRcEQ1YXloOTJjMUh5UTlEdV95WHdnTFNhelF3U1phellZeE5rZnBJRVk1VEs4VUJLUXU4amxCUQ?oc=5",
-      "source": "kalkine.com",
-      "published": "2026-12-07 16:47 UTC"
-    },
-    {
-      "title": "Nasdaq and S&P 500 Fall on Dec 7 as Chip Stocks Slide - Peradaban.id",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lWTIyMm5BSG1JY2VnZkNrWVZHak9NTGtySWhESjNuVlRqblVwek5COEJMR050UGFFeUxyTUIzM3VJdzhEWHNoSjFHR2pqQWI1eDdtek02bW9YR0dhV3laVkNR?oc=5",
-      "source": "Peradaban.id",
-      "published": "2026-12-07 16:22 UTC"
-    },
-    {
-      "title": "[U.S. Stocks] Tesla-SpaceX Merger Talks Collapse... Nasdaq Falls 1.2% - 아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6Mi1NdUlJUVVxWW9fUTkwM19yYUNhcndHcDJaQWVSX2dTYWVaTnN2R1V2bGZvSUJOUlJnWkFJZ2Z3WTlZOGlvLVZvZVRDM1Jhb0dZeldGNWhGcWlsYzI4SWlrNXY?oc=5",
-      "source": "아시아경제",
-      "published": "2026-12-07 14:57 UTC"
-    },
-    {
-      "title": "US Stock Market This Week: Will the AI Sell-Off Deepen as Fed Rate Hike Fears Grow? - Stocks Down Under",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQzByd0ZMV0ZJbDZ3ak9HNXZOT1IxcENMY01WQW5ybER0bXE1azBRWkdGTW9Yb2tFMks3NjBpX1V1QXBuZDllVEM5b2xDZU51dGRjRlE3ZXBmX2o3VFF1MmczeFZoaW1HRnNsVDdqaGcwMlRKTkJEM3RMa05Vd3RjVQ?oc=5",
-      "source": "Stocks Down Under",
-      "published": "2026-12-06 16:16 UTC"
-    },
-    {
-      "title": "Nasdaq Futures Rise as Investors Await Fed Rate Decision - Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16VzJFTWs1UEp0cnc5VFFra1FaeGpwazNsd3VMRmFFazNKRjJTWkpXTXdMV3g1TUJqZmpkQmRjc1ZCUHVDbi1EYmpJTV9aRV9nV05lWXMzZzk5bE1UN0JFR280M0lyeXl2ajQ0?oc=5",
-      "source": "Demokratis.co.id",
-      "published": "2026-12-07 01:36 UTC"
-    },
-    {
-      "title": "Stocks to watch on Monday - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aNVdTZUluVDhDM09WcjBCOEtqVTJZRkFpWEJpR0R4NVZLaWxYUmMycllrQkM5RnVDZEdjMVJUY0M0T3ZhcHNaOEtjRkNsUVM5UWlRaG51bjdZb1U1ejlWSXpqU0M3WUJaQS0zUHFaMWdjTk9KMUE?oc=5",
-      "source": "联合早报",
-      "published": "2026-12-07 00:53 UTC"
+      "title": "US stocks today: Nasdaq falls 1% at open as AI jitters linger; Tesla drops - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaHlTT1pxenk3d25kSTUxTmR1V0NhYlNWNkNqT0ZuYnQ1U0Q2emdPOV9SUkU3ck5HR0d5Z2dyWUo2WmthR1RCd295cm9ZdHdzWnJwdEd5QjhBVUxzWGZwTERYa0c1Z1k0VUtvM2JrbFZYOVhsUTNpSXQ1UXNZdy1nSG9kdHNxcnh6VHhEZlVtV1ZuVGRCM1Q3bXJmOVlwb19wenZSYk9SeU1BQzNlWWRtMjVFY1p4WWkyQXhxOThEVDRQNTZBNGlLM1V5UVVEMWFrUHcyT3lERmJrTmNlR3lIQzBiWWJhcWx6YkdUZGc0eVdpUUtSOTVoSmd4ZDZubjjSAfgBQVVfeXFMTno0Y3RuV0gtNldwcE1FN0NjNEtXdHdtSWhFLVJUei14TURzakRmeUs2bUV6TnhjaHJpN0lWUG5ZbWluU0d0Z3JkYi1PS0tGLXBsa2tFZzQ2ZVFSTlczN01VTkZ4R3Zna3VkQ0UyR1N5OG1RaEZ1Z01EaHNIdEcyVmZwQlR4V3lsUi1mTmJWOTRvVy1nN05nbERQSkFySGNNc1prUnZLdEpOTUpXTkZyeW1JS0JTeUdRYktWbHNDd3hDNkVmTEUxS3RnRkE5RXo4NHh5OGJhVVZ4SmpQWE9iaEZ4aEVpTXNaZWxYd2l5cEh3djJaU0w0dmM?oc=5",
+      "source": "The Economic Times",
+      "published": "2026-12-07 14:38 UTC"
     }
   ],
   "errors": []
