@@ -1,19 +1,11 @@
 {
-  "updated": "2026-12-16T02:51:13.783764+00:00",
+  "updated": "2026-12-16T17:50:15.178230+00:00",
   "prices": {
     "QQQ": {
-      "close": 631.8,
-      "date": "2026-12-14",
-      "change_pct": -1.37,
+      "close": 634.15,
+      "date": "2026-12-16",
+      "change_pct": 1.22,
       "history": [
-        {
-          "date": "2026-09-21",
-          "close": 741.47
-        },
-        {
-          "date": "2026-09-22",
-          "close": 747.46
-        },
         {
           "date": "2026-09-23",
           "close": 741.21
@@ -245,22 +237,22 @@
         {
           "date": "2026-12-14",
           "close": 631.8
+        },
+        {
+          "date": "2026-12-15",
+          "close": 626.53
+        },
+        {
+          "date": "2026-12-16",
+          "close": 634.15
         }
       ]
     },
     "AAPL": {
-      "close": 332.67,
-      "date": "2026-12-14",
-      "change_pct": -1.77,
+      "close": 326.54,
+      "date": "2026-12-16",
+      "change_pct": -0.35,
       "history": [
-        {
-          "date": "2026-09-21",
-          "close": 338.98
-        },
-        {
-          "date": "2026-09-22",
-          "close": 339.75
-        },
         {
           "date": "2026-09-23",
           "close": 337.02
@@ -492,22 +484,22 @@
         {
           "date": "2026-12-14",
           "close": 332.67
+        },
+        {
+          "date": "2026-12-15",
+          "close": 327.68
+        },
+        {
+          "date": "2026-12-16",
+          "close": 326.54
         }
       ]
     },
     "MSFT": {
-      "close": 428.19,
-      "date": "2026-12-14",
-      "change_pct": -2.66,
+      "close": 425.605,
+      "date": "2026-12-16",
+      "change_pct": 0.79,
       "history": [
-        {
-          "date": "2026-09-21",
-          "close": 501.61
-        },
-        {
-          "date": "2026-09-22",
-          "close": 498.0
-        },
         {
           "date": "2026-09-23",
           "close": 500.59
@@ -739,22 +731,22 @@
         {
           "date": "2026-12-14",
           "close": 428.19
+        },
+        {
+          "date": "2026-12-15",
+          "close": 422.28
+        },
+        {
+          "date": "2026-12-16",
+          "close": 425.605
         }
       ]
     },
     "NVDA": {
-      "close": 123.62,
-      "date": "2026-12-14",
-      "change_pct": -3.07,
+      "close": 120.255,
+      "date": "2026-12-16",
+      "change_pct": 0.87,
       "history": [
-        {
-          "date": "2026-09-21",
-          "close": 227.38
-        },
-        {
-          "date": "2026-09-22",
-          "close": 228.87
-        },
         {
           "date": "2026-09-23",
           "close": 225.51
@@ -986,22 +978,22 @@
         {
           "date": "2026-12-14",
           "close": 123.62
+        },
+        {
+          "date": "2026-12-15",
+          "close": 119.22
+        },
+        {
+          "date": "2026-12-16",
+          "close": 120.255
         }
       ]
     },
     "AMZN": {
-      "close": 253.28,
-      "date": "2026-12-14",
-      "change_pct": 0.35,
+      "close": 249.1301,
+      "date": "2026-12-16",
+      "change_pct": -0.69,
       "history": [
-        {
-          "date": "2026-09-21",
-          "close": 258.45
-        },
-        {
-          "date": "2026-09-22",
-          "close": 254.98
-        },
         {
           "date": "2026-09-23",
           "close": 249.27
@@ -1233,22 +1225,22 @@
         {
           "date": "2026-12-14",
           "close": 253.28
+        },
+        {
+          "date": "2026-12-15",
+          "close": 250.87
+        },
+        {
+          "date": "2026-12-16",
+          "close": 249.1301
         }
       ]
     },
     "GOOGL": {
-      "close": 266.59,
-      "date": "2026-12-14",
-      "change_pct": -0.84,
+      "close": 263.5351,
+      "date": "2026-12-16",
+      "change_pct": 0.37,
       "history": [
-        {
-          "date": "2026-09-21",
-          "close": 354.97
-        },
-        {
-          "date": "2026-09-22",
-          "close": 351.16
-        },
         {
           "date": "2026-09-23",
           "close": 337.83
@@ -1480,22 +1472,22 @@
         {
           "date": "2026-12-14",
           "close": 266.59
+        },
+        {
+          "date": "2026-12-15",
+          "close": 262.57
+        },
+        {
+          "date": "2026-12-16",
+          "close": 263.5351
         }
       ]
     },
     "META": {
-      "close": 659.14,
-      "date": "2026-12-14",
-      "change_pct": -4.1,
+      "close": 667.4208,
+      "date": "2026-12-16",
+      "change_pct": 1.47,
       "history": [
-        {
-          "date": "2026-09-21",
-          "close": 741.25
-        },
-        {
-          "date": "2026-09-22",
-          "close": 736.6
-        },
         {
           "date": "2026-09-23",
           "close": 744.1
@@ -1727,22 +1719,22 @@
         {
           "date": "2026-12-14",
           "close": 659.14
+        },
+        {
+          "date": "2026-12-15",
+          "close": 657.72
+        },
+        {
+          "date": "2026-12-16",
+          "close": 667.4208
         }
       ]
     },
     "TSLA": {
-      "close": 362.57,
-      "date": "2026-12-14",
-      "change_pct": 3.84,
+      "close": 362.02,
+      "date": "2026-12-16",
+      "change_pct": -1.14,
       "history": [
-        {
-          "date": "2026-09-21",
-          "close": 375.3
-        },
-        {
-          "date": "2026-09-22",
-          "close": 378.9
-        },
         {
           "date": "2026-09-23",
           "close": 380.12
@@ -1974,22 +1966,22 @@
         {
           "date": "2026-12-14",
           "close": 362.57
+        },
+        {
+          "date": "2026-12-15",
+          "close": 366.18
+        },
+        {
+          "date": "2026-12-16",
+          "close": 362.02
         }
       ]
     },
     "AVGO": {
-      "close": 348.12,
-      "date": "2026-12-14",
-      "change_pct": -0.76,
+      "close": 358.34,
+      "date": "2026-12-16",
+      "change_pct": 2.4,
       "history": [
-        {
-          "date": "2026-09-21",
-          "close": 362.66
-        },
-        {
-          "date": "2026-09-22",
-          "close": 364.54
-        },
         {
           "date": "2026-09-23",
           "close": 354.99
@@ -2221,22 +2213,22 @@
         {
           "date": "2026-12-14",
           "close": 348.12
+        },
+        {
+          "date": "2026-12-15",
+          "close": 349.95
+        },
+        {
+          "date": "2026-12-16",
+          "close": 358.34
         }
       ]
     },
     "AMD": {
-      "close": 408.5,
-      "date": "2026-12-14",
-      "change_pct": -2.8,
+      "close": 439.01,
+      "date": "2026-12-16",
+      "change_pct": 5.58,
       "history": [
-        {
-          "date": "2026-09-21",
-          "close": 615.52
-        },
-        {
-          "date": "2026-09-22",
-          "close": 623.77
-        },
         {
           "date": "2026-09-23",
           "close": 614.61
@@ -2468,22 +2460,22 @@
         {
           "date": "2026-12-14",
           "close": 408.5
+        },
+        {
+          "date": "2026-12-15",
+          "close": 415.79
+        },
+        {
+          "date": "2026-12-16",
+          "close": 439.01
         }
       ]
     },
     "NFLX": {
-      "close": 59.41,
-      "date": "2026-12-14",
-      "change_pct": -4.01,
+      "close": 59.515,
+      "date": "2026-12-16",
+      "change_pct": 1.61,
       "history": [
-        {
-          "date": "2026-09-21",
-          "close": 73.36
-        },
-        {
-          "date": "2026-09-22",
-          "close": 72.16
-        },
         {
           "date": "2026-09-23",
           "close": 71.36
@@ -2715,22 +2707,22 @@
         {
           "date": "2026-12-14",
           "close": 59.41
+        },
+        {
+          "date": "2026-12-15",
+          "close": 58.57
+        },
+        {
+          "date": "2026-12-16",
+          "close": 59.515
         }
       ]
     },
     "COST": {
-      "close": 1036.5601,
-      "date": "2026-12-14",
-      "change_pct": -1.17,
+      "close": 1017.4927,
+      "date": "2026-12-16",
+      "change_pct": 0.56,
       "history": [
-        {
-          "date": "2026-09-21",
-          "close": 898.48
-        },
-        {
-          "date": "2026-09-22",
-          "close": 899.41
-        },
         {
           "date": "2026-09-23",
           "close": 904.7
@@ -2962,11 +2954,25 @@
         {
           "date": "2026-12-14",
           "close": 1036.5601
+        },
+        {
+          "date": "2026-12-15",
+          "close": 1011.81
+        },
+        {
+          "date": "2026-12-16",
+          "close": 1017.4927
         }
       ]
     }
   },
   "news": [
+    {
+      "title": "Nasdaq Jumps on Chip Hopes - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDJyU3dWTGtXUjNRYVhmSXdUMGotOE9sNTBUU0lvM2FoWUZjYk1KTjB0Q1NNdlBwdTNfVG9NcEtpSXpMOV80LTE1S2JZUzdGOUFCclFkRnFfNFF2UmV0MTZCTHlRRlVkSFRtOERmcTh1U0oxd2ZCYXVZU2tiYzlzVThhSkIzOEhBOWJaMWhiTUIwOUpxR0pMcldzcFpZMTh4R1V2M21FN2t2aEVNQnM0UXlR?oc=5",
+      "source": "WSJ",
+      "published": "2026-12-16 14:50 UTC"
+    },
     {
       "title": "Should You Sell Your Stocks in December Now That the Federal Reserve Is Hiking Rates? History Says There's a Clear Answer. - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYTJjMUFRRVBNZzBPWHJ5TzBLNHRVSDJna0FpUnNnNXN0c25LZmx1Y3YyS2tWUVdPTmlKZFhPcVZTS3FuUlhjTmh5LWRQYUszX3BkR0JENVZUaG93cWF2M2poVlBFUm8tdFNza2xxdXhmLWNKemE3NXZTeXhnc2tRdWRPU0djNXVvd1lsQjZnY1RLSTlOYXV4Szk0WGJoakhGRzlYbi1TSnVtTlBBZHE1RmlBZUNENnB0NkpfNDlR?oc=5",
@@ -2974,10 +2980,28 @@
       "published": "2026-12-15 20:05 UTC"
     },
     {
-      "title": "Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRVB2dGJMVzNrdUpJeC1FWEJBMmN0S3FMbUZTcC1FWUl5aS12UUFuSWxuUGhaME13TVNvTm9FRUJ1bVRRQlF2WjNQYjJmYTNEQjJpeUhPc2ZxNmpnbnlEMG9HWk1OdjA4VUdJbWowWUdCcmxaQnZvMGJOQUdrMDJkeGdMX2l4OEJEWWZCUjVPQTJrYnhNaUdueVVrSjk0RFgxWWc?oc=5",
-      "source": "WSJ",
-      "published": "2026-12-15 21:47 UTC"
+      "title": "US stocks close lower as Dow, Nasdaq erase 2026 gains - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNkxtalF4MDNXS1U3OWdzT3ZJNUQzTmE2XzVvbnBrRV8tbGJxc05abHdwRFg4d2pneFFNNWZqQkNHRnU4OEZ5NU9BYVNCRkRXSEl6c2FscjJjdl9fRFVKUC1TQXRURGFrbTFIQ2Z1OHpYOFpoRWNiTlo0bFYtTThObE5kTnJyeDRGdGlBamY0X3ozUG8?oc=5",
+      "source": "Anadolu Ajansı",
+      "published": "2026-12-16 03:31 UTC"
+    },
+    {
+      "title": "U.S. stock index futures rebound collectively; AI-related stocks recover, with Nasdaq futures up 1.4% | Key Highlights Tonight - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWG5nQmRia19hSURHelNyX3dyOUQxUURKdWZOQ2NmNjVtRVllcU1wZFdsQjFVY1hQVFgxVjZQQjI4OEpidk9iTU5VM1AwVGd5V3AyanVYT09leVhGOGo2MGVuS1FDVGxiMGlSSGU0aG1kTlFKNDgyUDVhMW0zREcyaDUwcThFNFBkS3RuaTZqc25KYUVDQ0J0Z0twejVlSEFqQUlyYVQySnUwYmR6QUJoRExkZw?oc=5",
+      "source": "Moomoo",
+      "published": "2026-12-16 13:12 UTC"
+    },
+    {
+      "title": "Wall Street Futures Gain 1% as AI Stocks Rebound Ahead of US Retail Sales Data: Dow Jones, S&P, Nasdaq - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMEIyTmxwQWQxZnZRNFJXMXhRY0d2QjZveEVFRjI4bXB2X2tGTWdIM3lySDhkdmtSclRYZ3B5d0E5REU2MUdCazBGV2JLajJBMHc1V1BIT0Z3cGxXSmdzNjR2V2N5WmZIaGtKX2lZdEYxNVRuZ0FRb3JDQ1p0SnNYNw?oc=5",
+      "source": "Yahoo Finance UK",
+      "published": "2026-12-16 10:00 UTC"
+    },
+    {
+      "title": "US Stocks Rise With Tech Higher; Dollar Advances: Markets Wrap - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-15 22:06 UTC"
     },
     {
       "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
@@ -2986,10 +3010,10 @@
       "published": "2026-12-16 01:00 UTC"
     },
     {
-      "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
-      "source": "Bloomberg",
-      "published": "2026-12-16 01:09 UTC"
+      "title": "Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRVB2dGJMVzNrdUpJeC1FWEJBMmN0S3FMbUZTcC1FWUl5aS12UUFuSWxuUGhaME13TVNvTm9FRUJ1bVRRQlF2WjNQYjJmYTNEQjJpeUhPc2ZxNmpnbnlEMG9HWk1OdjA4VUdJbWowWUdCcmxaQnZvMGJOQUdrMDJkeGdMX2l4OEJEWWZCUjVPQTJrYnhNaUdueVVrSjk0RFgxWWc?oc=5",
+      "source": "WSJ",
+      "published": "2026-12-15 21:47 UTC"
     },
     {
       "title": "Stock Market Midday, Dec. 15: Stocks Slide as Inflation Remains Sticky Despite Oracle's 10% Surge - Nasdaq",
@@ -2998,10 +3022,16 @@
       "published": "2026-12-15 17:18 UTC"
     },
     {
-      "title": "Should You Sell Your Stocks in December Now That the Federal Reserve Is Hiking Rates? History Says There's a Clear Answer. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYjFWTUVMNmtkNXZ4cVJWdmtmUEd3QlVhdDlreEc3aFBtb1JxaThMa1lSVGg3VmJ4aERDUkdETUhKUWVBc1IwbVhzbFRjZ192dnNmT01MM1JBa1hMVVFOeW1ibHozeHI3NHFhVFkxeGRsVE5aLWVyOGJZNEdhak1CVzc0VnZVN2hRS3J6VG43Tk9rWUhnVkQ2R01WLTBaTnAtTnJ5NllPYlJ4b1ZCYVhoYlc4aW1FUFlXR0NJNHdvU2JteGtFNEVIVDc1cTg2M2ZDVGc1bVFoeWt3ZHFCdmhLNzJ2MXVWazZLWUFXaF85anBqRlp4cUE?oc=5",
-      "source": "The Motley Fool",
-      "published": "2026-12-15 19:45 UTC"
+      "title": "2 Mortgage & Related Services Stocks to Watch Amid Industry Headwinds - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ2VWenZJYi1GUmhIYVNndmJZdEhpc1hYNDh2eHI2Yi10a2pxbjlJQTdwTV9rRUY3RUVicE1XQzJIRWRfeGI3UWxtOVBxVjlyS3plLVdTSFZQb091VEQ1Vl9sald5NGNoRnNXR0FtZ2d5Mzd4NmZRV3BDbkZWWHBiZl9LYzlUckg0UTVQWjdNNWxEOExwdnRSOTRmeXY?oc=5",
+      "source": "Nasdaq",
+      "published": "2026-12-15 15:26 UTC"
+    },
+    {
+      "title": "3 Homebuilder Stocks for 2027 as Rate Risks Test U.S. Housing Demand - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNkxaU0s2SjNzQktQeG9tTDhZaTFyMXIwbUdlWDJkcGlXOWlvWldKUXhHakY4aWcwRllsVGUza1lNVHdxcWp1M1hfdzBBc25hZnJSLXQ3eXlEeFp0bG1zZDFieHN0LVl4YTljZFB0TEhweUtxWmktV1JtXy15YUZtYWVCdXN1Sll3WmVEZlRoVnZjemg1MkE?oc=5",
+      "source": "Nasdaq",
+      "published": "2026-12-15 15:58 UTC"
     },
     {
       "title": "The Fed’s Next Rate Hikes Could Hit These 3 Financial Stocks Especially Hard - Nasdaq",
@@ -3010,64 +3040,40 @@
       "published": "2026-12-15 16:45 UTC"
     },
     {
-      "title": "The Federal Reserve's December Interest Rate Hike Is Bad News for This Popular Vanguard ETF - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOXo3bXBDSmlpdUxFd1JfZHZ2cHppZUpyRHNoelFreDNiT0owT1lINUhaSzdMNUFTZ1Z6T0hrcUVZVGpFeXd2QmtFRmoxdDZNOU15SkhpRkZ4cF8wa3F3Nld1ZHJXR0hMOEx3NVh4WVFDWlY3bktOSEcydUlZNlhOd0dZOWtNUXNFcHJtWjQzQ296RU1ieXZxTGx2UWthSmxZd2l2RGpCeXJjRU9HVDJDdEtWSGFmUWVFNVZqdnYtYw?oc=5",
-      "source": "The Motley Fool",
-      "published": "2026-12-15 12:12 UTC"
+      "title": "November retail sales today at 8:30 a.m.: Why strong holiday shopping could send Dow Jones, S&P 500 and Na - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQaVZvZlA4WlZhSWpUSUpVb01SbGNhZHdCZ3pFZE5LdTBFVlVQakFreE9sQ1FUdi14b2ZYUXJ6VWVITXA4NHFlZVh6WlAzMFdzb1ZJS3lsR2hRaEo5MlVvTWFzSTUtbE43dUhKVldpR1VKYXltU0MxVHFIaXhhaXV6eGFjNTNTSXczYU41eXBaSmFqWlNrZzljM1laMDQzalJScjZxWUVlODdIT0dNOFBHdGRDOWpRV0dSeDRSYi1sZGVTdjlBUnFHYWVucGdOck5LZ1VEajVubnVKZXVqaklQLUYtcFlPZXNnckpBcGZZWWpNYUh4WFRNYWUtYmZZYVlkZE4zODZfSENjcWg3a2ZudWUxSkE2QdIBmwJBVV95cUxQM2RoOGVlRlFVaFJKaVIzNmE0eVp6Zmc3cGpSQmFOcnN6OERQLUU3cVlObjZlemRJYm9JUkdoTUhfbmdmNXpoUzgya1VTNzZSUWRvRDVMOWJlX05FR0dDUkVKMENacVBuZzMtRXM1TnE4aDdrbnMxSTZxelV6ZXRCZGYzUUxqSzNpaG5zbHFQMC1SM3FtODFVblJlRTFvdkd6amRtX25yem0tRG02UndEVUsyd3RsRFFyMS1MM2ZWV0tzUzNiYllEZlNWdHA1VVQxNUt3MFhCY091VG5UU1F4NW84OHlwVXN3NVJyOHFSSWRKd1lON0gxbE5jak9BalRZUDJVUUR2OFU3M0JiMmVKOGIybVlxaVhKYk00?oc=5",
+      "source": "The Economic Times",
+      "published": "2026-12-16 11:38 UTC"
     },
     {
-      "title": "3 AI Stocks Leading the Next Phase of the AI Boom (PLTR, ZETA, META) - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmFGQ3Jra3ZDV3h3Mm01ZGtxYWlBNHMwNWloeDFpa1dUbjhBVUc3UW9KWTJrbTgtTGJMRWVVQmEwTVcwb0ljLTBVV1RjRG9wLUpKakVLR2NuMEthcHdUQXBoOWN4Q3ptbEsweG5uZ194X3pGNFZ0alJvWU9GOHY4QW55ZUl3aV9teXhyZ2J3?oc=5",
-      "source": "Nasdaq",
-      "published": "2026-12-14 16:36 UTC"
+      "title": "Nasdaq Futures Climb 1% as Chip Stocks Rally Ahead of Retail Sales, PMI Data - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sSGxCTEVKaTVYYnk4YnFIc2w1VjBPaFliOXJjbDk0ODZTbUk4VlZXUkZRdE1RM1BnaTVCUWFUN0R3ZnlYWmlDdEZITUg5QmdsX3lmUzJsTFJZQ1JDMm56WkRBbk9fc3doRThQVFlRNkoyLW5nQ1E?oc=5",
+      "source": "BigGo Finance",
+      "published": "2026-12-16 13:35 UTC"
     },
     {
-      "title": "3 Consumer Loan Stocks to Watch as Industry Challenges Mount - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeFZYcXNqRXlLRzFvcGVhcGdfVURHZTNoLWZGTXpyZXZfamoxRTB3YXlqNnlxa19ld2M2cUcxLVNoN1dlaklsVkxnamFaS2t4clp0ekU5ZWxKaFZoNk9hU0pQdkpCVzdTTnN2UllhZXZDY2xjZDY2ZWUxNmk0MnNReDNxS05PTTFfVnRralJaWQ?oc=5",
-      "source": "Nasdaq",
-      "published": "2026-12-14 12:44 UTC"
+      "title": "S&P 500, Nasdaq climb as rebound in chips leads tech higher - The Edge Malaysia",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3TWxiTjhycTNWOGRscXdlTDNrbkN6U0FFSGU3NXJPdC1JS2xUWW5lVjUyLWVqejc4RlFZX1hsWW1FUXY0cXpzRVhTNlJzLWVN?oc=5",
+      "source": "The Edge Malaysia",
+      "published": "2026-12-16 14:45 UTC"
     },
     {
-      "title": "Fed's Capital Relief: 5 Bank Stocks Worth Watching for 2027 - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeklyM2pjMml4a2NpQmEtU04zanNldEhIRWN4anBncUVsZkpoY2RFZ19TQlpOMkxhVGdzOG9mMUF3T3dkYVNOMjRucDRyTnMxRExPYXdNSG1LWHdMN3J4UjdidDBEQVBMRkQ1T3FfNHdORW5KOHRYYlliSnE2dVBlLXJ5M2VOQW5ySXB2LWZB?oc=5",
-      "source": "Nasdaq",
-      "published": "2026-12-14 12:37 UTC"
+      "title": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - FOREX.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSlNwdTVYMUNCNm4xR3lzcTBJRzNTSl94WUdLOHVzVWZ4T1dwWERSTjR6VFdrNDhQRUtFd3RpUXlYaElCM1luYjk1Q1huQk5kbUZKWlZ4eHlwN24zV2VNOVg2eC1ONzJMSHFQSzdhanJfcHJMY0oyTlNkTW5xRW5nWjBERTJIMldpbjBxN2pwYlR0N1BCbUs1SUdMQmdKMXFUcUtQT18tb0pEZVdjQ0gyaXdBS2hBRU9MbFE?oc=5",
+      "source": "FOREX.com",
+      "published": "2026-12-15 01:51 UTC"
     },
     {
-      "title": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - Forex.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSm5NazNweENaYWFkNXB5cTgtRGdOVTVfM3JkY0xVT2xBaGUxQ1ZONVM4Q3hWUjRTRG00a1FWVEV6SFpNU1g0dkxWaloxUjczS1lzRFJqQk1yS25xakJmcVlrcEN0Mm91bFRldDZ5MmVJSHA5X0trSjNKRTRoQ1ZGR3lQRGlubVN4c3FKTUdiVkZpUmJYTmN5Rnc2LWNaZ25kbUl4VFdYSkhhLTI5ZHB0eDk0SmRFWGh2ZGF1c0Jn?oc=5",
-      "source": "Forex.com",
-      "published": "2026-12-14 13:27 UTC"
+      "title": "Chip Stocks Outpace a Flat Stock Market After Wednesday's Open - StockTitan",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT0FrX2x3ZWVLd2ZtVXdnSjhzaWx2T1c4cHJiRHg4Mnl3Y0Z4a05fOHlZaGFONjZ4U1lfXzZ4T2JJLWdjQzhUMUZWRGtmaXdfV1BUWVlmblpyYXNqZlpObHNsNm5TYUtmSjRJRlhhTXhEX3JVT3dMNkpNNUhjOUlQXzdB?oc=5",
+      "source": "StockTitan",
+      "published": "2026-12-16 11:58 UTC"
     },
     {
-      "title": "US Stock Market Faces the Prospect of 4.5% Fed Interest Rates in January - Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTVpwSVZFMlR1UVZUUWtGa1piQXlubnc1UXl4VlZlU1NlY3c3TTdoR3RvYzNmMFY5QnFlRDY4SEtMNXFVT0twZ3pnVUNHLU8tWkxvV3owVGlHSTFsRXVlOHhkVFZ4RG9OU1JKa084a3BoUWFIdHJmb1JINm5Ma1JXWTJMQkJFMFF6eWdsMDE4Nlk2TDU5NEE0MnhISnNwMGE5?oc=5",
-      "source": "Coinpaper",
-      "published": "2026-12-15 16:26 UTC"
-    },
-    {
-      "title": "Fed Chair Kevin Warsh Just Uttered 11 Words That Terrified The Stock Market. Here's Why Investors Should Be Buying Anyway. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOblV6ZC1vcm1YRnNpSHJXMGluelRuY19XUDFJUUNMTzljQkZvUldaS25kRE5sX0pVaDVzc0h0ckgzWjRIM1k4Mmxaa0tOOHcyVnRrcUN0elBfRThjN2hqSy1RYkhGa1ZZLTY2ZU81bTQ1cVZ3bVp6S3RWMldkSlNRNGtsLTYyZkNmcGhwbXd2N1NJczY5bnkwdG9YWDcyazN4bG1yazVJQzM3bk5VeUV4MWhPelFza3NoTlNlM3gtZENmcDVHWnROYkhWT3c1Ni0xXzR1SGlURzBCMk1CbkhFYW1sc0hJTVpLaDMybjJWUlA0Z2xxQ2c?oc=5",
-      "source": "The Motley Fool",
-      "published": "2026-12-14 13:21 UTC"
-    },
-    {
-      "title": "US Stock Market Today: Dow Jones Futures Rise 1.4%, Nasdaq and S&P 500 Futures Rally Ahead of US PPI Data - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTV5cVdZenJvQ2loNURnY2JFbDBwdHNGYWlRbjdyeHpCUUZzMWFkazNPTDlxNi0ta3ZtMTRkNmJzLXNVeTdyRW1OQVUzcDNhQXZKajdPMWtyRkhhdUk3M09KamxadVg0ZmI2ZGdKeGlIbGx3dnFLV0dHVHk5V0k1eWwyUFlPLU0yQkdHZklXT05sR3luc3JrY3hra3FHU1oxdGV0aFVrTnlCNEZjXzlfTTVRZ0ZjV19RY09MWm51djFTYzhad2VHV1dzTXlNZThRTE9vT25JdWhIU1hZQTBtME03YW9mYk1UWDVnekg5WDB4dw?oc=5",
-      "source": "Kotak Neo",
-      "published": "2026-12-15 12:07 UTC"
-    },
-    {
-      "title": "Market Movers blog: Nasdaq and S&P 500 tick up on tech rebound - Investment Week",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
-      "source": "Investment Week",
-      "published": "2026-12-15 11:50 UTC"
-    },
-    {
-      "title": "Why Is the US Stock Market Falling Today? Dow Drops 276 Points Ahead of Oracle Earnings - Stocks Down Under",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZYWRfZGVsbkxtaWFEcTA4am9jSlJFbnhMcVB3T1pkYkNQLXBua2ZUWUFhQnJrUnR4QXNncW1IVDkxZGdjRkRIQk1uaTFHNVhNTWplZUNDTm13Qm9RRGlhamZrYmM1NWN4dUlJaG5zQVpCRFpUQkNkMWktcUliZU0?oc=5",
-      "source": "Stocks Down Under",
-      "published": "2026-12-14 20:24 UTC"
+      "title": "Stock Market Today, DIA Falls 1.59% as Stocks Close Lower - Gotrade",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WaTRBa0gyVjdudW1mUXByZ2ZBcmptTEx0a0p4dUw2alZMMWlpUWxnbGduNjYwdTY2S3JGNzFaZloxcFRlTVNKb281Snh5MWw4cWZTZWliTl9tZkNieWJ4WnpjcUtGb28tVHJyT3I1cXZVWjNDMy1Ma3NFU0c?oc=5",
+      "source": "Gotrade",
+      "published": "2026-12-16 04:00 UTC"
     },
     {
       "title": "US stocks fall as rate fears and AI doubts weigh on market - Chosunbiz",
@@ -3076,16 +3082,10 @@
       "published": "2026-12-14 21:18 UTC"
     },
     {
-      "title": "Nasdaq opens higher as AI concerns persist, Oracle earnings in focus - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVGFqU0hUcWVQWEYwdHdWVE5yWUdaRW03NjI5X0pMY0VsNmNKdEZtY2d6dWhwV0pFV1lQS1lUMzZIUjlpeHN3QWZ2VlVpWW91amVNRG1vVWg0OEI0ejdocVlpUVVHQm1CRzVmM1NjM2d2VGtsRVBUOUE4ek5qdkJJVENTZUh4UFhnczZQd2N6WDNLUE1CVGpNVTA2azYtX3JWLXVjcHBMRGdfeEE0dG5QX2Jmc3hRaUNlWDlqZDJ3MWFtZw?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-14 14:41 UTC"
-    },
-    {
-      "title": "Markets \"gave in to panic\": U.S. stocks rose after their worst start to December since 2018 - Oninvest",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTXl1a1dyYkxpSmZWeTJlRTlGdmNLSEhaZUdZMDJPcHFBNVlsMno2YVFxYUlPTDM2UUdZZEJGTDdMOUtMNWM4QS13LURiaF85UDh2UjlLV3E2b2FuRFNZa0RDRDRjLVBhSllKSEkwWnRHQTNvVUZVcTZNc3lJa091ZXFFbmhhbWNkMHh6WHV1LTkyQ1JpakY1ZWFxTm5pWjZwNVhOS0w2bWpkYmhIY093VjlpX05GN18tdTB3?oc=5",
-      "source": "Oninvest",
-      "published": "2026-12-14 15:34 UTC"
+      "title": "US Stock Market Today: Dow Jones Futures Rise 1.4%, Nasdaq and S&P 500 Futures Rally Ahead of US PPI Data - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTV5cVdZenJvQ2loNURnY2JFbDBwdHNGYWlRbjdyeHpCUUZzMWFkazNPTDlxNi0ta3ZtMTRkNmJzLXNVeTdyRW1OQVUzcDNhQXZKajdPMWtyRkhhdUk3M09KamxadVg0ZmI2ZGdKeGlIbGx3dnFLV0dHVHk5V0k1eWwyUFlPLU0yQkdHZklXT05sR3luc3JrY3hra3FHU1oxdGV0aFVrTnlCNEZjXzlfTTVRZ0ZjV19RY09MWm51djFTYzhad2VHV1dzTXlNZThRTE9vT25JdWhIU1hZQTBtME03YW9mYk1UWDVnekg5WDB4dw?oc=5",
+      "source": "Kotak Neo",
+      "published": "2026-12-15 12:07 UTC"
     }
   ],
   "errors": []
