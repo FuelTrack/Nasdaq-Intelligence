@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:20:28.081929+00:00",
+  "updated": "2026-12-16T02:51:13.783764+00:00",
   "prices": {
     "QQQ": {
       "close": 631.8,
@@ -2968,28 +2968,58 @@
   },
   "news": [
     {
+      "title": "Should You Sell Your Stocks in December Now That the Federal Reserve Is Hiking Rates? History Says There's a Clear Answer. - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYTJjMUFRRVBNZzBPWHJ5TzBLNHRVSDJna0FpUnNnNXN0c25LZmx1Y3YyS2tWUVdPTmlKZFhPcVZTS3FuUlhjTmh5LWRQYUszX3BkR0JENVZUaG93cWF2M2poVlBFUm8tdFNza2xxdXhmLWNKemE3NXZTeXhnc2tRdWRPU0djNXVvd1lsQjZnY1RLSTlOYXV4Szk0WGJoakhGRzlYbi1TSnVtTlBBZHE1RmlBZUNENnB0NkpfNDlR?oc=5",
+      "source": "Nasdaq",
+      "published": "2026-12-15 20:05 UTC"
+    },
+    {
+      "title": "Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRVB2dGJMVzNrdUpJeC1FWEJBMmN0S3FMbUZTcC1FWUl5aS12UUFuSWxuUGhaME13TVNvTm9FRUJ1bVRRQlF2WjNQYjJmYTNEQjJpeUhPc2ZxNmpnbnlEMG9HWk1OdjA4VUdJbWowWUdCcmxaQnZvMGJOQUdrMDJkeGdMX2l4OEJEWWZCUjVPQTJrYnhNaUdueVVrSjk0RFgxWWc?oc=5",
+      "source": "WSJ",
+      "published": "2026-12-15 21:47 UTC"
+    },
+    {
+      "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNREljX28yQmFUMDB1Nm9ydzZ6QmF5enVTcExKeS1mWjM5ZTRETmlSX3RZUDNkRlBmSEFVN3ZxR2llbHZ1SkZnRExvX2lXQms4Wi1pSkFVSW5xWkpZVnZvV1BLQ29VUW1wUEl5MG1mX2xMcWNVUHctdS05eGxRWVE0R05RNXQ1TDl2LU9PZ3BqZmlWR3ZzVU5zTXBtcGRHZ3pucnl4Z3EwSXRjb3RHLXBrS2NfV0tvaG94ZW9ZWUpn?oc=5",
+      "source": "The Motley Fool",
+      "published": "2026-12-16 01:00 UTC"
+    },
+    {
+      "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
+      "source": "Bloomberg",
+      "published": "2026-12-16 01:09 UTC"
+    },
+    {
+      "title": "Stock Market Midday, Dec. 15: Stocks Slide as Inflation Remains Sticky Despite Oracle's 10% Surge - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVWxybDg3dEtMT0MySHVfWURYNUt2T1NaSGtLM1VuWFNnaHEwbG9kTGh0bmFTajdGc2dtWmU2R3pscUxyM2lkdmtaWkt3QkdmVllkblB6NkczWmlCLUl6ellrMTNkRjJ3WktCVUVwMFo2YkxnRVJydXAzMEJVTlhUaVhab1pDeEdGTGZlbmpObm9MTVpkdGJtT3FJMGI4Wl9tVXJQLU50cHpOYVdCdUdlT3A3eHBUaEF2UlNlYlF3?oc=5",
+      "source": "Nasdaq",
+      "published": "2026-12-15 17:18 UTC"
+    },
+    {
+      "title": "Should You Sell Your Stocks in December Now That the Federal Reserve Is Hiking Rates? History Says There's a Clear Answer. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYjFWTUVMNmtkNXZ4cVJWdmtmUEd3QlVhdDlreEc3aFBtb1JxaThMa1lSVGg3VmJ4aERDUkdETUhKUWVBc1IwbVhzbFRjZ192dnNmT01MM1JBa1hMVVFOeW1ibHozeHI3NHFhVFkxeGRsVE5aLWVyOGJZNEdhak1CVzc0VnZVN2hRS3J6VG43Tk9rWUhnVkQ2R01WLTBaTnAtTnJ5NllPYlJ4b1ZCYVhoYlc4aW1FUFlXR0NJNHdvU2JteGtFNEVIVDc1cTg2M2ZDVGc1bVFoeWt3ZHFCdmhLNzJ2MXVWazZLWUFXaF85anBqRlp4cUE?oc=5",
+      "source": "The Motley Fool",
+      "published": "2026-12-15 19:45 UTC"
+    },
+    {
+      "title": "The Fed’s Next Rate Hikes Could Hit These 3 Financial Stocks Especially Hard - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeFc4WGZ5UFFvTUZwdy1iQkNZczVScUlhSGhlcnRDNnFhNVE3anpBWDhxeHh0VnZPS0NPWHpTeHRsUGVGOHhMYngxbFZHSUdwV2pYd2pZbVl0NnJSSmQxY0hPc2tQMHNtTTU5NVR6bTJfSjdyWEZqNHdpUGxGT0VhZkI4SmNwYzVsYnpndlFVMzUwRWRjUTd4bkRHeGZXcEFEZEJUemV3?oc=5",
+      "source": "Nasdaq",
+      "published": "2026-12-15 16:45 UTC"
+    },
+    {
+      "title": "The Federal Reserve's December Interest Rate Hike Is Bad News for This Popular Vanguard ETF - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOXo3bXBDSmlpdUxFd1JfZHZ2cHppZUpyRHNoelFreDNiT0owT1lINUhaSzdMNUFTZ1Z6T0hrcUVZVGpFeXd2QmtFRmoxdDZNOU15SkhpRkZ4cF8wa3F3Nld1ZHJXR0hMOEx3NVh4WVFDWlY3bktOSEcydUlZNlhOd0dZOWtNUXNFcHJtWjQzQ296RU1ieXZxTGx2UWthSmxZd2l2RGpCeXJjRU9HVDJDdEtWSGFmUWVFNVZqdnYtYw?oc=5",
+      "source": "The Motley Fool",
+      "published": "2026-12-15 12:12 UTC"
+    },
+    {
       "title": "3 AI Stocks Leading the Next Phase of the AI Boom (PLTR, ZETA, META) - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmFGQ3Jra3ZDV3h3Mm01ZGtxYWlBNHMwNWloeDFpa1dUbjhBVUc3UW9KWTJrbTgtTGJMRWVVQmEwTVcwb0ljLTBVV1RjRG9wLUpKakVLR2NuMEthcHdUQXBoOWN4Q3ptbEsweG5uZ194X3pGNFZ0alJvWU9GOHY4QW55ZUl3aV9teXhyZ2J3?oc=5",
       "source": "Nasdaq",
       "published": "2026-12-14 16:36 UTC"
-    },
-    {
-      "title": "Fed Chair Kevin Warsh Just Uttered 11 Words That Terrified The Stock Market. Here's Why Investors Should Be Buying Anyway. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOblV6ZC1vcm1YRnNpSHJXMGluelRuY19XUDFJUUNMTzljQkZvUldaS25kRE5sX0pVaDVzc0h0ckgzWjRIM1k4Mmxaa0tOOHcyVnRrcUN0elBfRThjN2hqSy1RYkhGa1ZZLTY2ZU81bTQ1cVZ3bVp6S3RWMldkSlNRNGtsLTYyZkNmcGhwbXd2N1NJczY5bnkwdG9YWDcyazN4bG1yazVJQzM3bk5VeUV4MWhPelFza3NoTlNlM3gtZENmcDVHWnROYkhWT3c1Ni0xXzR1SGlURzBCMk1CbkhFYW1sc0hJTVpLaDMybjJWUlA0Z2xxQ2c?oc=5",
-      "source": "The Motley Fool",
-      "published": "2026-12-14 13:21 UTC"
-    },
-    {
-      "title": "Nasdaq Closes Down 1.18% as AI Investment and High Interest Rate Concerns Weigh on New York Stock Market - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON1N4bktvaks1cC1SMlZDQzBvdVB3Vy12cHF6Q2lPZXViX2w5UzlPVzg5QV9OM1Z0bVRjNDg0SldrTF9XcjZTZUFyZi1pUzM3UTBsbl9wTHVycHNzUk9KZnN4dHk3MW5HR2xaV3V2OEJnZEExTjVPQnFhTG8tRzJ6aTc0UmxDVkoyQ1JHWG9B?oc=5",
-      "source": "조선일보",
-      "published": "2026-12-15 00:02 UTC"
-    },
-    {
-      "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight As Oracle Results Lift Sentiment Ahead Of PPI Data — ORCL, NFLX, NVAX, USAR Stocks In Focus - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNdzQ0elJTR0xRdEVxNlVBc0RKRnRYbDV3UmRBUlJkcHAtSnpma2p2Z2lOaTFyazM5R3A4M0E2R3FBMjB5UGRocWpLOEE2QzRucUxGYzZ3WTlKMlRRU0otOGk3NVhTWWhwQ2txeHllTWs2YTVTSFZiZEZyMzY1OXR0bjhpUGFpNkZ0UVhUMUJ0MVpLQlpWc2tESUxRQTZpa2todWY1UGhBSmg2SFM3R2Q1VjRReHIzbXhtUlU2UUZMZ1pqc3gzMjM1Sy1qel9DQ2ZNWm1zVEZyNUVjcXdvcmtqUDJ3V1VGSDRXUEcxMFAwVmFURVM5dlhISlVjYWVtTU9ibXZjVWZrVXJudnJuemw4X2tkQW1EUnpaVWc?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-15 02:52 UTC"
     },
     {
       "title": "3 Consumer Loan Stocks to Watch as Industry Challenges Mount - Nasdaq",
@@ -2998,28 +3028,46 @@
       "published": "2026-12-14 12:44 UTC"
     },
     {
-      "title": "U.S. Stocks Close Lower on AI Funding, Further Fed Tightening Fears; Nasdaq Drops 1.18% - bloomingbit",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90cmJ6bU1FdWNYbG8yTC1qcTNFY0JXSURIQUFqMTVGNTYtZmZ0cFhrWm1tUnNXdlprX2N2N2Y3cy1oVHJKRGtnanlYanhBYmlLS19qSA?oc=5",
-      "source": "bloomingbit",
-      "published": "2026-12-14 21:18 UTC"
+      "title": "Fed's Capital Relief: 5 Bank Stocks Worth Watching for 2027 - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeklyM2pjMml4a2NpQmEtU04zanNldEhIRWN4anBncUVsZkpoY2RFZ19TQlpOMkxhVGdzOG9mMUF3T3dkYVNOMjRucDRyTnMxRExPYXdNSG1LWHdMN3J4UjdidDBEQVBMRkQ1T3FfNHdORW5KOHRYYlliSnE2dVBlLXJ5M2VOQW5ySXB2LWZB?oc=5",
+      "source": "Nasdaq",
+      "published": "2026-12-14 12:37 UTC"
     },
     {
-      "title": "US stocks rebound, but last week’s selloff still has the technicals on the defensive - investingLive",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNczRyaXZaUGZvRW1oWVhEWTM1dDB6dVJhZDhhRmpzREtfT2NBUTJFLWNLZE1kdERSdTRnU0lQTHYtVDYtSkd6RU45b0EyUEpPUHdGX2txbnc4RHFTYnVnM1JoNUFmbk1Rb0g5aDlId3RmcjhMNW9uQjJJLUNvY0JVOEt1Zi1HelctcmN3blBTNW16ZVQ3OUNoUGIzSHZYVUxxN3RPQ3hZdElYM0M5WVI2aUJCcmk3Y09LcHRuRm5FMkJITFhCWGFnSw?oc=5",
-      "source": "investingLive",
-      "published": "2026-12-14 16:18 UTC"
-    },
-    {
-      "title": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - FOREX.com",
+      "title": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - Forex.com",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSm5NazNweENaYWFkNXB5cTgtRGdOVTVfM3JkY0xVT2xBaGUxQ1ZONVM4Q3hWUjRTRG00a1FWVEV6SFpNU1g0dkxWaloxUjczS1lzRFJqQk1yS25xakJmcVlrcEN0Mm91bFRldDZ5MmVJSHA5X0trSjNKRTRoQ1ZGR3lQRGlubVN4c3FKTUdiVkZpUmJYTmN5Rnc2LWNaZ25kbUl4VFdYSkhhLTI5ZHB0eDk0SmRFWGh2ZGF1c0Jn?oc=5",
-      "source": "FOREX.com",
-      "published": "2026-12-13 16:03 UTC"
+      "source": "Forex.com",
+      "published": "2026-12-14 13:27 UTC"
     },
     {
-      "title": "Nasdaq, S&P 500, Dow Jones struggle as AI stock sell-off and Fed rate hike fears weigh on Wall Street | Hindustan Times - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOOUpMNDJrRm1oOHVvTlQ0TFhrZEJ1YVAwNG9CNm00aDRVakpmME5vbUEyQkRxTGV4ZXh3NFJPYzhnZGVWTG1VSGFOZXBKWkFZVnZfWW9rTFpMUWZtaW5mWVRWQW1oWUh2QjNVamN3bUxwcFk4SGlCUWxaYVJRYmotUVpFb3FjRFJybFpsQ2xiSVhVNWc1ZkFGNVZvdnVmQm1kRUt0UlBNdWY3ckhmR2tycTROQ3BJZW9KVzVQMVhIcmxBSE1qS0ZZNEpjeGROZzFsejNnMHkzNEZtWkdrYW9YalNqemxMU1Fodl9hdW1iZEFyTTJLUE51NjFpWW91dDDSAYQCQVVfeXFMTXBTX2d5VEw0aVJBWjVsUnBJaHZyc2NyV0NuQWk4VS1TNlJfUlFSNlNiZG1lVUJaVUpjTkZJY3pQa3ZRcVVKNzBTcUh4MUkwZURCQUtlVXF1MmlKN3k1NDRTTXNURXM1UFNyNmRDZFprQ3VCaUZDYy1WTXRZTVVZbFpHdXduOU1ka3VQT0lVSE5HTDRkeDBObGNYUXNsak8wVHdsMEVWZmNIb2VDNGh3X2tsWUozVjhpOFVDbGl6UXhTclY2QkZScVVTbUZrSkJyeEw4bkY2azFwbXdSMXFLYVRDdE11V0V2VlJLRWxqeWUwV0YyVkx6amlxQk8xR0NsbDQyaHc?oc=5",
-      "source": "Hindustan Times",
-      "published": "2026-12-14 18:16 UTC"
+      "title": "US Stock Market Faces the Prospect of 4.5% Fed Interest Rates in January - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTVpwSVZFMlR1UVZUUWtGa1piQXlubnc1UXl4VlZlU1NlY3c3TTdoR3RvYzNmMFY5QnFlRDY4SEtMNXFVT0twZ3pnVUNHLU8tWkxvV3owVGlHSTFsRXVlOHhkVFZ4RG9OU1JKa084a3BoUWFIdHJmb1JINm5Ma1JXWTJMQkJFMFF6eWdsMDE4Nlk2TDU5NEE0MnhISnNwMGE5?oc=5",
+      "source": "Coinpaper",
+      "published": "2026-12-15 16:26 UTC"
+    },
+    {
+      "title": "Fed Chair Kevin Warsh Just Uttered 11 Words That Terrified The Stock Market. Here's Why Investors Should Be Buying Anyway. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOblV6ZC1vcm1YRnNpSHJXMGluelRuY19XUDFJUUNMTzljQkZvUldaS25kRE5sX0pVaDVzc0h0ckgzWjRIM1k4Mmxaa0tOOHcyVnRrcUN0elBfRThjN2hqSy1RYkhGa1ZZLTY2ZU81bTQ1cVZ3bVp6S3RWMldkSlNRNGtsLTYyZkNmcGhwbXd2N1NJczY5bnkwdG9YWDcyazN4bG1yazVJQzM3bk5VeUV4MWhPelFza3NoTlNlM3gtZENmcDVHWnROYkhWT3c1Ni0xXzR1SGlURzBCMk1CbkhFYW1sc0hJTVpLaDMybjJWUlA0Z2xxQ2c?oc=5",
+      "source": "The Motley Fool",
+      "published": "2026-12-14 13:21 UTC"
+    },
+    {
+      "title": "US Stock Market Today: Dow Jones Futures Rise 1.4%, Nasdaq and S&P 500 Futures Rally Ahead of US PPI Data - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTV5cVdZenJvQ2loNURnY2JFbDBwdHNGYWlRbjdyeHpCUUZzMWFkazNPTDlxNi0ta3ZtMTRkNmJzLXNVeTdyRW1OQVUzcDNhQXZKajdPMWtyRkhhdUk3M09KamxadVg0ZmI2ZGdKeGlIbGx3dnFLV0dHVHk5V0k1eWwyUFlPLU0yQkdHZklXT05sR3luc3JrY3hra3FHU1oxdGV0aFVrTnlCNEZjXzlfTTVRZ0ZjV19RY09MWm51djFTYzhad2VHV1dzTXlNZThRTE9vT25JdWhIU1hZQTBtME03YW9mYk1UWDVnekg5WDB4dw?oc=5",
+      "source": "Kotak Neo",
+      "published": "2026-12-15 12:07 UTC"
+    },
+    {
+      "title": "Market Movers blog: Nasdaq and S&P 500 tick up on tech rebound - Investment Week",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
+      "source": "Investment Week",
+      "published": "2026-12-15 11:50 UTC"
+    },
+    {
+      "title": "Why Is the US Stock Market Falling Today? Dow Drops 276 Points Ahead of Oracle Earnings - Stocks Down Under",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZYWRfZGVsbkxtaWFEcTA4am9jSlJFbnhMcVB3T1pkYkNQLXBua2ZUWUFhQnJrUnR4QXNncW1IVDkxZGdjRkRIQk1uaTFHNVhNTWplZUNDTm13Qm9RRGlhamZrYmM1NWN4dUlJaG5zQVpCRFpUQkNkMWktcUliZU0?oc=5",
+      "source": "Stocks Down Under",
+      "published": "2026-12-14 20:24 UTC"
     },
     {
       "title": "US stocks fall as rate fears and AI doubts weigh on market - Chosunbiz",
@@ -3028,64 +3076,16 @@
       "published": "2026-12-14 21:18 UTC"
     },
     {
-      "title": "Fed's Capital Relief: 5 Bank Stocks Worth Watching for 2027 - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeklyM2pjMml4a2NpQmEtU04zanNldEhIRWN4anBncUVsZkpoY2RFZ19TQlpOMkxhVGdzOG9mMUF3T3dkYVNOMjRucDRyTnMxRExPYXdNSG1LWHdMN3J4UjdidDBEQVBMRkQ1T3FfNHdORW5KOHRYYlliSnE2dVBlLXJ5M2VOQW5ySXB2LWZB?oc=5",
-      "source": "Nasdaq",
-      "published": "2026-12-14 12:37 UTC"
-    },
-    {
       "title": "Nasdaq opens higher as AI concerns persist, Oracle earnings in focus - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVGFqU0hUcWVQWEYwdHdWVE5yWUdaRW03NjI5X0pMY0VsNmNKdEZtY2d6dWhwV0pFV1lQS1lUMzZIUjlpeHN3QWZ2VlVpWW91amVNRG1vVWg0OEI0ejdocVlpUVVHQm1CRzVmM1NjM2d2VGtsRVBUOUE4ek5qdkJJVENTZUh4UFhnczZQd2N6WDNLUE1CVGpNVTA2azYtX3JWLXVjcHBMRGdfeEE0dG5QX2Jmc3hRaUNlWDlqZDJ3MWFtZw?oc=5",
       "source": "TradingView",
       "published": "2026-12-14 14:41 UTC"
     },
     {
-      "title": "Consumer Defensive Stocks Are Soaring. Is It Time to Invest? - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZGdVTVRoUWtkTzQ3OXlrUy0tRDhTS3NCRGhPOGxtRXJHcXhPOXgwVHp6dkNiQ0N5bjl6LTBvdFNIbjUyZzE2QmRadmwxb3BWdFRfNi00YVZPSEdKLWw3enhCSzF5a0xkbXFURXpJZGRwYkFNMVhCdVJsNDdTdEZhN3BvLUs3X0ZEZ0dMRw?oc=5",
-      "source": "Nasdaq",
-      "published": "2026-12-13 23:43 UTC"
-    },
-    {
-      "title": "US Stock Market Today: Nasdaq Spikes On Tech Rebound; S&P, Dow See Muted Gains After Rough Week - NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTUgxZFVkWXZPNFhRRWU2R0xhVGdnbDFER3dGRmV6R1pnWlFETzBFTHZRLThHYjZ6Rk84bzVDdFZ4SUhQWTU1ZkhhRDN1T1ZrSnB5TC1KNkdQWHJFd0piSERvVXBacUc0TmdmaUJnSDdiRTNIMU1ZSkRVZi01WU4zTm1fUS1walNRSVV1MHduQ2ZpVGlGeC10UzhzN25ITzM5czFjc2RxWXliY1hTTlZBYkdSRFNzckVtTE9Ib2MzaGlTOUotQ2IxZ20wcllFeERPZEHSAdoBQVVfeXFMTkdrRWh2NWtIV1lyc2R4cS1JdWVHVW5JUF95YnZxRF9kLWxYYlQxQnpNdENfRWNYZlB1NG5EdFM0ZHRFQ1diUVliWnlySmVZbTFZeHZwMjdoZlZJV3JIZTRjdW9MMUx6Tkxob3BtZmxZVUtwekstQ2xiSGhMcTVaRldBdnBYWXpweWNOVDZpdmhaNWxBTzk3RTg1QlBzMU1EUFptbkFFLWtFQ1VMMmFQM2gyUldpNDd2NHZDUVh1QUxGMHJ2WlRLN3hIdV84ZDJleXdoOG5rcEhXa3c?oc=5",
-      "source": "NDTV Profit",
-      "published": "2026-12-14 14:39 UTC"
-    },
-    {
-      "title": "US Stocks Edge Higher, Dow Up 52 Points; AI Concerns Keep Gains in Check - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04TVlSVUdNTDVDb013eTktenV6T2xHX2pIMVR1OTYyLVQzOXQ3RXpFWnlwMm1uanU1dDc4aHdDdUdmc01PUTJYWDEyZlU2eHZ0YUNwR2k1X3RnVUpqakhzTHpqaGFIdHFac0Y2aXYtWXl0UXUyX2c?oc=5",
-      "source": "BigGo Finance",
-      "published": "2026-12-14 15:55 UTC"
-    },
-    {
-      "title": "[New York Stock Market] Indexes Rise as Tech Stocks Rebound... Nasdaq Up 1.2% - 아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qT3FWTnNmVjljd1BGTExBQnZ6Smw2bUJza0hnOVdyYThDLWJNenYyNkVxcjVYemY2NUtQVV9JQXJoNXZ4YkRZcEppSkE2anFYMXNxS1dhS1QtT3o3UzY1RmR0WGptUUdXLVZDWEc2bWFzblVBeFFVYzRpOWY?oc=5",
-      "source": "아시아경제",
-      "published": "2026-12-14 15:12 UTC"
-    },
-    {
-      "title": "Wall Street Stocks Reverse Gains as Tech and Banks Retreat - Limapagi",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41OWlMY1FsVGJkRGlzZmU5NU1EMGhhd0ZPUmRLYmd6c1Y0VldrcmxBNXNZcFhiMnNMaTlqRWcyWUFRSXJ6clYtN3Z0RVpDRC1McUJydjZGTG1iYjdkRU90ZEtXcDBRN25tb0ZTbXlpVTM?oc=5",
-      "source": "Limapagi",
-      "published": "2026-12-14 17:49 UTC"
-    },
-    {
-      "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNVXBIVTdvWVpiMVNhemFsQzdGT0FxRHlWbDNVbVRVaUM1NGhtUWdmaExBa1Y5WjFRNy1PVXpQSy1WWFUtOGExTGxrOHliMzlKdFlqZVhUeVVaV2V5YkFhcHQwcHRvMUNTcDJPZlJWSUZpUUNLMUVwLVNaNTdyRTRCRzRFc3VoR19adWYtdW9CaElOTUtzeWotenoyVklHdEJ0TWJhZWxQek52WEJXamZINmZ4djFQRXQ2X2dhdzZuenJ4cmVGVVBpZlpZV0V5dk9zZmM2VDh6WnFJQkpITXlKSFcyV05oaUY0ZFBzUE0wbmZkN09kbEVjNV8xVkNmVEkteE9TcmhsNXRDcHN1aS1Ba1ZPNFRsTDlrWWtobnRR?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-14 03:24 UTC"
-    },
-    {
-      "title": "Wall Street Stocks Reverse Gains as Tech and Banks Retreat - Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tcC15amdrVmt1LUJVaHpBTTY0eHhXLTk4MWZDMldtYm1NYlltNktDOXZ1RWk5Y0tya0VCb2lIdzdsbnczWFUybzZFT0ptbkNQWktLZVM2ajJyd1BRUkRwY2J0LTY?oc=5",
-      "source": "Demokratis.co.id",
-      "published": "2026-12-14 17:49 UTC"
-    },
-    {
-      "title": "US Stock Market prediction for Monday: S&P 500, Dow Jones, Nasdaq, Russell 2000 eye positive start, Oracle - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxObkVzY3BsMG9vXzh0SjBWM3MzOFFFSGI4WWQyenZwLXdFQ3dkT29va1ZLeWpteEpmTUFWejNwcmhfUHlDZExXUGxWdlVZSzhrQXJnZXJ3THBjRmFXX3hJRXBkRGVSYXBrbzF4b2FZdDdsSGpPTmVMVnRqak55RC15cjhENWl2STB6dGpHV3JEMENMUXd4YzJLOTVQZUJTbzlDYmxXaDh4RFhrWTZucFlrQUZZczBKUlMtMVZndDRBZVNoN0c4dEtNYmNNV3o4UUlfT0FxY25oTkNjbmlZWXJMZVZuQlJlNDhjeThFNnhmMGRRcDN1OUthQ2ZCbzdOZFZXU0lmYVlFS0k0WlEtdE1MOTF2Y2ZUUWFCa2FGbW1HOVZueHI5SXR3NdIBrgJBVV95cUxObDQ4X0ZMcUZTSTcxYy02V2dmWkpFd1RhcXZZRUJfN1UyZDdyZDdXeS16dnFiMGdwZnZRQmtYcENpUEg5QktKcDFrQlI1SDJ5aG1pN2tlTjdvSG1EU1UtXzFSY21Ga0VZb2VOa1Zza2c2bDIyNHhhQW9IVDBCMDRfWXVJdi03R2hVbktReGZuQ0M0UmwtanRMbktNRnMyWDBUS0t3VFpPZldnY05UamNKOG5lU2N4dXJ5UDFuZUx3QkRLTzk0c0JiUm5vX0d5TWhRSXdkVVZ1ZmFfVU9jUWxXUDVwYk41Mnc5UlE0cUF5aC1Cd0gzX3BHZUZGQU5heWJEYUdZSUZYRG1nQ3JSTTVadkViMXFDVWN3ZERhWnV6Vm5JT0xJUnlkdEZ5MFpBUQ?oc=5",
-      "source": "The Economic Times",
-      "published": "2026-12-13 14:22 UTC"
+      "title": "Markets \"gave in to panic\": U.S. stocks rose after their worst start to December since 2018 - Oninvest",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTXl1a1dyYkxpSmZWeTJlRTlGdmNLSEhaZUdZMDJPcHFBNVlsMno2YVFxYUlPTDM2UUdZZEJGTDdMOUtMNWM4QS13LURiaF85UDh2UjlLV3E2b2FuRFNZa0RDRDRjLVBhSllKSEkwWnRHQTNvVUZVcTZNc3lJa091ZXFFbmhhbWNkMHh6WHV1LTkyQ1JpakY1ZWFxTm5pWjZwNVhOS0w2bWpkYmhIY093VjlpX05GN18tdTB3?oc=5",
+      "source": "Oninvest",
+      "published": "2026-12-14 15:34 UTC"
     }
   ],
   "errors": []
