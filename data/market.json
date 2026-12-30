@@ -1,15 +1,11 @@
 {
-  "updated": "2026-12-29T15:39:53.657275+00:00",
+  "updated": "2026-12-30T14:55:49.856006+00:00",
   "prices": {
     "QQQ": {
-      "close": 679.03,
-      "date": "2026-12-29",
-      "change_pct": 0.05,
+      "close": 677.18,
+      "date": "2026-12-30",
+      "change_pct": 0.36,
       "history": [
-        {
-          "date": "2026-10-05",
-          "close": 756.2
-        },
         {
           "date": "2026-10-06",
           "close": 759.66
@@ -244,19 +240,19 @@
         },
         {
           "date": "2026-12-29",
-          "close": 679.03
+          "close": 674.72
+        },
+        {
+          "date": "2026-12-30",
+          "close": 677.18
         }
       ]
     },
     "AAPL": {
-      "close": 343.84,
-      "date": "2026-12-29",
-      "change_pct": 0.02,
+      "close": 342.975,
+      "date": "2026-12-30",
+      "change_pct": -0.12,
       "history": [
-        {
-          "date": "2026-10-05",
-          "close": 332.89
-        },
         {
           "date": "2026-10-06",
           "close": 333.63
@@ -491,19 +487,19 @@
         },
         {
           "date": "2026-12-29",
-          "close": 343.84
+          "close": 343.4
+        },
+        {
+          "date": "2026-12-30",
+          "close": 342.975
         }
       ]
     },
     "MSFT": {
-      "close": 462.22,
-      "date": "2026-12-29",
-      "change_pct": -0.33,
+      "close": 464.725,
+      "date": "2026-12-30",
+      "change_pct": 0.62,
       "history": [
-        {
-          "date": "2026-10-05",
-          "close": 525.18
-        },
         {
           "date": "2026-10-06",
           "close": 529.3
@@ -738,19 +734,19 @@
         },
         {
           "date": "2026-12-29",
-          "close": 462.22
+          "close": 461.84
+        },
+        {
+          "date": "2026-12-30",
+          "close": 464.725
         }
       ]
     },
     "NVDA": {
-      "close": 141.905,
-      "date": "2026-12-29",
-      "change_pct": 0.04,
+      "close": 138.725,
+      "date": "2026-12-30",
+      "change_pct": -0.99,
       "history": [
-        {
-          "date": "2026-10-05",
-          "close": 238.9
-        },
         {
           "date": "2026-10-06",
           "close": 239.24
@@ -985,19 +981,19 @@
         },
         {
           "date": "2026-12-29",
-          "close": 141.905
+          "close": 140.11
+        },
+        {
+          "date": "2026-12-30",
+          "close": 138.725
         }
       ]
     },
     "AMZN": {
-      "close": 273.16,
-      "date": "2026-12-29",
-      "change_pct": -0.32,
+      "close": 273.98,
+      "date": "2026-12-30",
+      "change_pct": -0.0,
       "history": [
-        {
-          "date": "2026-10-05",
-          "close": 251.4
-        },
         {
           "date": "2026-10-06",
           "close": 256.29
@@ -1232,19 +1228,19 @@
         },
         {
           "date": "2026-12-29",
-          "close": 273.16
+          "close": 273.99
+        },
+        {
+          "date": "2026-12-30",
+          "close": 273.98
         }
       ]
     },
     "GOOGL": {
-      "close": 287.505,
-      "date": "2026-12-29",
-      "change_pct": -0.92,
+      "close": 284.35,
+      "date": "2026-12-30",
+      "change_pct": -0.42,
       "history": [
-        {
-          "date": "2026-10-05",
-          "close": 346.47
-        },
         {
           "date": "2026-10-06",
           "close": 347.68
@@ -1479,19 +1475,19 @@
         },
         {
           "date": "2026-12-29",
-          "close": 287.505
+          "close": 285.55
+        },
+        {
+          "date": "2026-12-30",
+          "close": 284.35
         }
       ]
     },
     "META": {
-      "close": 727.8001,
-      "date": "2026-12-29",
-      "change_pct": -0.18,
+      "close": 713.7875,
+      "date": "2026-12-30",
+      "change_pct": -1.15,
       "history": [
-        {
-          "date": "2026-10-05",
-          "close": 741.9
-        },
         {
           "date": "2026-10-06",
           "close": 738.88
@@ -1726,19 +1722,19 @@
         },
         {
           "date": "2026-12-29",
-          "close": 727.8001
+          "close": 722.07
+        },
+        {
+          "date": "2026-12-30",
+          "close": 713.7875
         }
       ]
     },
     "TSLA": {
-      "close": 386.88,
-      "date": "2026-12-29",
-      "change_pct": 0.27,
+      "close": 386.265,
+      "date": "2026-12-30",
+      "change_pct": 0.53,
       "history": [
-        {
-          "date": "2026-10-05",
-          "close": 378.73
-        },
         {
           "date": "2026-10-06",
           "close": 380.68
@@ -1973,19 +1969,19 @@
         },
         {
           "date": "2026-12-29",
-          "close": 386.88
+          "close": 384.24
+        },
+        {
+          "date": "2026-12-30",
+          "close": 386.265
         }
       ]
     },
     "AVGO": {
-      "close": 405.13,
-      "date": "2026-12-29",
-      "change_pct": 0.25,
+      "close": 399.79,
+      "date": "2026-12-30",
+      "change_pct": 0.45,
       "history": [
-        {
-          "date": "2026-10-05",
-          "close": 362.51
-        },
         {
           "date": "2026-10-06",
           "close": 375.81
@@ -2220,19 +2216,19 @@
         },
         {
           "date": "2026-12-29",
-          "close": 405.13
+          "close": 397.98
+        },
+        {
+          "date": "2026-12-30",
+          "close": 399.79
         }
       ]
     },
     "AMD": {
-      "close": 483.04,
-      "date": "2026-12-29",
-      "change_pct": -0.23,
+      "close": 484.86,
+      "date": "2026-12-30",
+      "change_pct": 1.66,
       "history": [
-        {
-          "date": "2026-10-05",
-          "close": 631.75
-        },
         {
           "date": "2026-10-06",
           "close": 649.42
@@ -2467,19 +2463,19 @@
         },
         {
           "date": "2026-12-29",
-          "close": 483.04
+          "close": 476.95
+        },
+        {
+          "date": "2026-12-30",
+          "close": 484.86
         }
       ]
     },
     "NFLX": {
-      "close": 64.015,
-      "date": "2026-12-29",
-      "change_pct": -0.91,
+      "close": 62.56,
+      "date": "2026-12-30",
+      "change_pct": -0.75,
       "history": [
-        {
-          "date": "2026-10-05",
-          "close": 67.5
-        },
         {
           "date": "2026-10-06",
           "close": 68.69
@@ -2714,19 +2710,19 @@
         },
         {
           "date": "2026-12-29",
-          "close": 64.015
+          "close": 63.03
+        },
+        {
+          "date": "2026-12-30",
+          "close": 62.56
         }
       ]
     },
     "COST": {
-      "close": 1051.58,
-      "date": "2026-12-29",
-      "change_pct": -0.14,
+      "close": 1051.725,
+      "date": "2026-12-30",
+      "change_pct": -0.48,
       "history": [
-        {
-          "date": "2026-10-05",
-          "close": 923.52
-        },
         {
           "date": "2026-10-06",
           "close": 935.68
@@ -2961,12 +2957,58 @@
         },
         {
           "date": "2026-12-29",
-          "close": 1051.58
+          "close": 1056.83
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1051.725
         }
       ]
     }
   },
   "news": [
+    {
+      "title": "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027 - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0hiSzVhOWNoUTIxU2xFekN1VFYybHBZTnVFQ2Q3dEpLSkFBZDA1dHM2SUs0LTgzaXZJdy02c0NQU2VZbHZ1YklDTWhKNzNaeUhpUXd2REVKbExIV2NwVTl5RE12aEcyaERQODkzdjUyRUw5ZXkxdUxuNFRwS3pEVW04Tm1TY01QU29udUJyMTZBNU1rQW9LZGxfZw?oc=5",
+      "source": "Nasdaq",
+      "published": "2026-12-30 01:20 UTC"
+    },
+    {
+      "title": "S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Wichita Eagle",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJbUF5a3hGVzNLRDg3dkl5bnltbkRGUUFFNmpVQnJsODczR1dLN2NuRU1MRUR1RVVxUjZGT0xDTGgyRTMzYWNmQW9jeTVOQUtOLWg1dHFmTkdQMkd5U2Nkb2NJSGQxalNWOG1adDN1b1pLVHVCZ3JuanB3TQ?oc=5",
+      "source": "Wichita Eagle",
+      "published": "2026-12-30 14:42 UTC"
+    },
+    {
+      "title": "10-year Treasury yield tops 5.1%, stocks fall for second day ahead of Fed minutes - CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZTlRSXEyNlNaRFpBa1JqMmNrdlpUQzE5NDVMdHpiMXBlV1ZZTjJ4SXFUT1VvUjFFbjUtc2NmeEtqclMzLW5Cal94UWtmaVA5RHA0Y0ljTC1sajFwa2VkajhXemxpVEZTSW8zbVdVZHBDMzh1TlkySmJEb3UwcnlrVzFETEkwRVN0akZyZ1VrNDBSamJnTU1oMFpMbFVzWEEtTzRn?oc=5",
+      "source": "CEO Economy",
+      "published": "2026-12-30 11:35 UTC"
+    },
+    {
+      "title": "S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes - The Standard (HK)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZzV1aTQ2TVhkbW8xN3lOWUNMVEd6RWtOVWFOOTlKQUpOV3k2QVVPLUdXbmxmLTdKbjZkMmJrT3hURmx3S2dnYlhEd013cC1la1Qtb2lQNmpha0x1MnFXX2VFU0RscDhxUHVjNXhieTFhWTBVSUhRenIyXzJyZFpzRTI5TUdQV3AzamhRVVFRQlNMd3F6eFpNWUNQY2VNMFFzbndEMFduUlBLWDAxN19oOHU2dGhtRnB5bFdJ?oc=5",
+      "source": "The Standard (HK)",
+      "published": "2026-12-30 14:42 UTC"
+    },
+    {
+      "title": "Nasdaq futures rise 0.49% as semiconductor stocks recover - grafa.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOEdZSms2MTNkVWJWaDQ0NlJaeFJueTlSTXBmT19XZHg2bFVtVjJSRy1FY0Nob3E1UllGMjVWNEs4MThfV19xdi1jVnFpcHFvM2dRYWxHY3UxWnNpZHd0dk4zZjRTUlNCb0MyU24wQS1reHpCTjJVU215cHhsdmh0RWVKX0lEU1dvQjhMbkk1dGhTUlNVLVE?oc=5",
+      "source": "grafa.com",
+      "published": "2026-12-30 14:47 UTC"
+    },
+    {
+      "title": "Nasdaq, S&P 500 futures steady as chip stocks recover; Fed minutes in focus - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0WDV6Y25PRENPMy1IX25Fb1ZzcWdYV1o3QWV1cEpwMEVpMWNzc3NWb1FaVzhkWVEwUTJhZnpSMF9XLU1IcWZKYi0taTl1SlBOdEYxM3Nxam1xN1V2QXFCVHRuY1Q3ZVJISWc4dld2dHpfZ0FGUy1sLWh3?oc=5",
+      "source": "AOL.com",
+      "published": "2026-12-30 12:45 UTC"
+    },
+    {
+      "title": "U.S. 10-Year Treasury Yield Breaches 5%, New York Stocks Fall for Second Day; Nasdaq Loses 25,000 Level - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83ZTBPZjRqMVZSaFVPWmJEb3RxSFJBVGxHeFRsMWZia1EtX21sQUJhTk9TR04ydHRMb0VHem1fNGJ5S2xZRWFFZGFNMWE3OWxiNmc3aVJBUHdKYk1HVHdqQXRfVVlSMXlyQWNkWHJ3Vlp0cmI1Q1E?oc=5",
+      "source": "BigGo Finance",
+      "published": "2026-12-29 21:55 UTC"
+    },
     {
       "title": "3 Shareholder Yield Stocks to Bet on in 2027 Amid Market Volatility - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdDNObGJONmdBRnE3Y1hfTHRYMzNhTC04WWYwblAxYjl2REdicEhhT3h3LXRBQnRwSVVfU1Zqd2Vhc2RSUmJTbjl3UHM3MVJpRlNyUWdNSmJUazU3d2N4ZW15MlU0aG5zR0dNbDlxb3BGd1h3bVhXUDVJTGpsaXFtMmdBRC1sVE9WRlpSWl9zTlNtTEFx?oc=5",
@@ -2974,118 +3016,76 @@
       "published": "2026-12-29 12:05 UTC"
     },
     {
-      "title": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - Forex.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSm5NazNweENaYWFkNXB5cTgtRGdOVTVfM3JkY0xVT2xBaGUxQ1ZONVM4Q3hWUjRTRG00a1FWVEV6SFpNU1g0dkxWaloxUjczS1lzRFJqQk1yS25xakJmcVlrcEN0Mm91bFRldDZ5MmVJSHA5X0trSjNKRTRoQ1ZGR3lQRGlubVN4c3FKTUdiVkZpUmJYTmN5Rnc2LWNaZ25kbUl4VFdYSkhhLTI5ZHB0eDk0SmRFWGh2ZGF1c0Jn?oc=5",
-      "source": "Forex.com",
-      "published": "2026-12-28 12:10 UTC"
-    },
-    {
-      "title": "Nasdaq Today: Flat as Chip Stocks Slip 0.9% Again - FinanceFeeds",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BUnZ2d09VUXdZaHItZWNPMXRGOGxWTGJhaHBhWXI3eXhOc3JiMFhUeTVFelllSVJKak96dE1yWWI4NUxieFBZYWg0MlZUUG9CcTl1c0p0aEJvNmY5VnJGNTV2bnFkZF9McmYtc0Nn?oc=5",
-      "source": "FinanceFeeds",
-      "published": "2026-12-29 15:02 UTC"
-    },
-    {
-      "title": "Move Over, Donald Trump! There's a New Stock Market Sheriff in 2027. - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX19iYjlhODg2T2JTc2pJWktVaGF1V2xhNmVDMkc4U3dvQkw0NzRwcVMtVzBobHlya3UyYUxoNjlIa09kT3J3WnVJdkZ1LVMxdVhURjVDZHYwSkhkY3ROWnJ6RC1oOFVLSHZWUlVMZ3ZDYllqb1FBVENHUlNiZElMM2ZzM1JpN3djUXVuUjhSOWxOZFVOb0dVYVdyM29JUmFDdkVRMThDejF4cVU5Z2N2ckZEWEtpcEdkS2RWaFZvTzlRcXZLZGNNRkN3M0RIUzFxY2FXSTRXd3pnbS04UVNldnRKUEpWdlk?oc=5",
-      "source": "The Globe and Mail",
-      "published": "2026-12-29 09:31 UTC"
-    },
-    {
-      "title": "How Did the Cuba Attack Affect the Stock Market Today? Dow Slips, Cruise Stocks Sink and Oil Prices Fall - International Business Times Australia",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOblUtaWNNY0VXa3NKcm1SOERYcERNeDFEdlNpSWp2ejg4VlFZYm1QWi1Eanh6eTdkWFJyNHMxVmZVRjhPeVBVM3dlTjliTndxVkpWdlJLeGJINlltYVBMaHAwS0s0WlE5c1dVXzg0QXpkTFhaRXNfVmtmdjRSZzZkYQ?oc=5",
-      "source": "International Business Times Australia",
-      "published": "2026-12-29 05:27 UTC"
-    },
-    {
-      "title": "History Says the Market Could Face Turmoil in 2027. 2 Strategies Can Turn Adversity Into Opportunity. - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQREdWQmFGZVlwSFhlOGdBNDVEUmJGWmoxdjgzVXZKTzlPbS1SOFhWM2FwVFZ0RUxWVk9LYXdINFoyT3EwUlJxWEphd1ptUGUyeFlvSkVGcEUtY0pBZUpLaVhZWl95bUFDcG95X2cyZW81Z0VFMllfcUczcF9mcThFeVB3eFEtWnh3SEtnNTE4TzR1Z2kxTFVTUmt2b2FXdXJudWUzZmt2S2tPVFV5Q0Q0NjhTTFg3VUZWWmlJ?oc=5",
-      "source": "Nasdaq",
-      "published": "2026-12-28 15:20 UTC"
-    },
-    {
-      "title": "US Stocks Barely Move While the 10-Year Treasury Yield Stays Above 5% - StockTitan",
+      "title": "Alphabet, Nvidia and Micron Fall as US Stocks Close Lower for a Second Day - StockTitan",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGpzWE1MUlNaZjRMeDFJY1pmSDU2TkJaVXpXdnJZQWdQd055SmNRREhuTVkzX2pIbnNRWFlRa0hVSUVQdFRCOHM4RWtnM0o4NTl2QmJ0QmNiOUJvM21RN1lmaGZKVkdxMTlzemx0Y2o5a1JjZk05YlZzSzFTOUVCRjBn?oc=5",
       "source": "StockTitan",
-      "published": "2026-12-29 15:10 UTC"
+      "published": "2026-12-29 23:24 UTC"
     },
     {
-      "title": "Why Goldman isn’t sweating one of the stock market’s biggest hurdles heading into 2027 - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbU1aSG5PbzNmc1RvcEV6UGxwcmN0MnBCeGkxYk50Rzk0ejRBNFJaRUwyUzM5elNpQU10SF84c3Z4YmxfY2tWdTRfaVQ4endqOG1ScE01TVhoZVFuZm5KMUxZMlRRTUhqYkxqbTRvdjhKeGJCRVFkeEhfeFItdVd5Y1RiQ29aQXY3YXpNLWlLU3hWcm03V1UxYnZOZ3NGUWJfRHFKb1lQMA?oc=5",
-      "source": "Business Insider",
-      "published": "2026-12-28 17:53 UTC"
+      "title": "US stock market today: Will there be Santa Claus rally to cheer S&P 500, Nasdaq, Dow Jones? Check top gain - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOenkyX1hqbjZqT1I3WEpKbUtGUHlRX3hoMHRFVkJfVXhXTy1JR3ZLU2hLNHVZcmZfcHBORVpna3l3MGJMZU1vMUZrdlVvM1BwOUkxV0tSN2hOMkpQMVgwbXdfQS1Vc3Q5RElxT3JHcXk1dmZyUkl0UnY5YWxwNUgzcWc2cnotQmVIZ1prb2F0YlZ4UW5uamxLLUFDQU9oMlVLWUZOdmFfRi1WLUhDaFBvcUlsNHVtazgzSWlCLUtxYUFWY1BrNU1yb3NhR3J6TXVuZGpqZV9OSlk3ajgzM2RFS3NZMWVibGNJVWFJRzQ3aHBVbXJ2MndRdTJ1MjNHYmJva0p3OUZkQ0RMNG95UHBGSE1IVHYzelN2UUNwR2hVdENoQlZUaWtzcjNn0gGvAkFVX3lxTE1PVFZuNmJocjhseUpPTWVrbmdSUkE5SEpjOEtKUTc2RE9rLWJxTXJuMHlYdVBYRmZ3cTdpdGh3QUI0cU1tbFpRVWNIRDNKNHBLNFJKUGl0WTNvNkdTM1doY1AwWHVoeW9VNnk1WUk2ZEd6VW5uZzk5MngxNHhVRW4zcmNidFNUbFJYMENjQzdrTkFMVlNKNkFrWnBveFFJMV92SlFILUdUdlRMZFNCSE84RWVuMWdwclpWSFJBR0FaWXZWYTRlRmh4dXZDbGxEZ2lCQXpGZ0dMWDU3eTQtWUhueVJRZ3FNcGRFZVJ6QzJGbDBoaGVaSVAwRzREaU9wUV9aZ1VUYldiZHdJdkR0TnlKYjVhWGZsRmlaMjNlWmJUVGV2Ry15eGxMRlJlcEpBSQ?oc=5",
+      "source": "The Economic Times",
+      "published": "2026-12-29 23:28 UTC"
     },
     {
-      "title": "Stock Market Today: Cuba Strikes Send S&P 500 and Nasdaq Lower - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaWlrWjV6VlJ4eDdRWlM3N3RVQk5sNUE0bkFKRG03TE1SdTZBMHRhazBSLXlKWXZfWXlFaVRMZ2dxRHByTTVaZlJnZVJLdHNlOFVzazFTOVdxOEU2UnotdlBtS0VSUkpDcmJUeS1oWkEwMTN2VWZ5eHZiaFp3bFMtbG9fbTRwdmJqZlhwdGpKZlBTR1ZBaXBLYlR3eHcwWFYtSGNRZGN3?oc=5",
-      "source": "CryptoRank",
-      "published": "2026-12-28 20:19 UTC"
-    },
-    {
-      "title": "S&P 500, Nasdaq end lower as China tensions weigh; KOSPI recovers after 2% slide - The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOXptY2d5UW8wNGVJZzVXdGtCci1kV2ozZVBkbXVERlJiRjR6WFZkSXMyTWt5UkxIUUZ1Sm5Sei1QcEpCWUlTZU9ub0tIdTdkek9zYWwyVXJ0RUF6dFhtZy1RT3RlQTg4R3BIR280WktSQlhyOG50OUd3SURIcW1qUENRV2RYa0ZlMnU4a1U4R19yODFrc1hBTFRXbWVMcExIMXFlRXZDeU5lbGxRSjF5UHo4SndITXhKM1ZibTdUQlZfMU9XbUNYVjJjWkdvaEdyYlI2elZnT0tzSzDSAeIBQVVfeXFMT2dxMWJaOVByZW5FanlvTW4xRTRnNGFFU25oekYxRnRDcVo0ZGhmNkxwM3ZKbWNWN1dUVGYtY2YyRkJUbVEtYUZyYlBoSDZGNC1SRmNfRWpYNzZTREtyWmhiUUpNRkEzSkd6ak9YSUxHZlliSzRENUJpdWNKbFZUNXBqUlNXbm5FNHBDMHctVWxpSTlrODlVSmJmd2VSMURCLTBDTG1yMGFHWnhjNDNEZUsyd2g4cmNTTG9jQUdKVzNvUVZSNkd1N3NvM1UwU3BTRnA0QUVXYl8zZi12bE9TLVJzQQ?oc=5",
-      "source": "The Financial Express",
-      "published": "2026-12-29 01:23 UTC"
-    },
-    {
-      "title": "Leadership Flips on Wall Street: Value Stocks Outpace Growth by 26 Percentage Points, Widest Gap Since 2000 - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LcmRGYTBuMUpuYWxWUHp6dVZIcDIwb21YaTJYS1ZlMWlWSHUxWjdqeHRENFlrMGdkNk00WjJEOXJTNHFQNjFDakFjZ1pfRFNucE5XSzN6QnJqbzF6ZFZRWDl2SkticEROU1NtOEtsWklkT2w4Qmc?oc=5",
-      "source": "BigGo Finance",
-      "published": "2026-12-28 00:55 UTC"
-    },
-    {
-      "title": "Dow Jones Futures Fall: Trump Says This Is Our 'Most Dangerous Enemy'; Amazon, SpaceX, Visa Near Buy Points - Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5",
-      "source": "Investor's Business Daily",
-      "published": "2026-12-28 04:00 UTC"
-    },
-    {
-      "title": "Nasdaq Falls 0.37% to 25,093 on Cuba Strike, Chip Law Fears - FinanceFeeds",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdG5PaVl3N2VzSDVZem9lUzNFSGZKRmo1ZHhFZWRmY3dRT3RiN18xYWtnSVBIWDJVR1p1Z2h1Z3M5Z0VySnRwYnZ1d2NXa1pQaWRrcm1qbDg2Z0MyVlppXzBFNWtVUFA4WjRZWm1KWVIwbjZKTmxYcENMTE1GMFFfZFNKd1UtZzlIb3V4QVZzQjJreHgzU0VQdU5hMVBxUXA2bDRGTWIxVDZ2Zw?oc=5",
-      "source": "FinanceFeeds",
-      "published": "2026-12-28 21:38 UTC"
-    },
-    {
-      "title": "Asian stocks, Nasdaq futures slip on chip concerns - The Business Times",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcVk2WlRyZDIwN1ctVDBWakozRlV5cHpNbGdTMUJoR3lIZmt3NmxKOFJZOXN1SnBURGtGNzF5WC1Id0UwTW9QVDFOOThPSDZjbjJrZjlmWEFGaGhldkRSNkg5d3ZQWVdySEdGNVBVcEVsWlJBTjF2NFhFeG1uXzJiSV9WeUFLLW1obnBMRXlmdlB5TkxpQjM1RUJiU050Zw?oc=5",
-      "source": "The Business Times",
-      "published": "2026-12-28 02:46 UTC"
-    },
-    {
-      "title": "Asian stocks and Nasdaq futures fall on concerns over chip export curbs - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3BPRW41bk9tMEZWeUw2SFp1TVJJekNQSDdQbU5EWDN1UENNZzRtTlozM3ktakh6cUxhXzFvWlFmQ3ZuMjFRRnVQYml6RmVTOHBieV9vSkZic0ctbHlCY3dXUVVvM2hsanViczlqd1E4c2xvRmU0WF9iVktab2lTcGNUYzlQaWpiVDVVU20tVGRpNG9MWjFoY0JsUEZQNzJaM3phMFpld21tdzU4bmVaNQ?oc=5",
-      "source": "联合早报",
-      "published": "2026-12-28 02:44 UTC"
-    },
-    {
-      "title": "🌏📉 ASIAN STOCKS AND NASDAQ FUTURES SLIDE AS CHIP EXPORT CONCERNS WEIGH ON MARKETS 💻 - Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBDSkxpWk4wUzZQRmo3ZXBtVWZ2WWdKZTJxdWJkbkF0VEZfWUZ2bHI4RFlTaENlZklQTXJr?oc=5",
-      "source": "Howl.link",
-      "published": "2026-12-28 02:31 UTC"
-    },
-    {
-      "title": "What 4 of 2026’s Hardest-Hit Stocks Can Teach Investors Heading Into 2027 - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmktay1VcjRCV2Y1RkpzZlVmOFctRzV4UGVYWjVZNUEwUFZXSmNoWDd6T2k2ei1OSFE5YWpQOE9lMnFYYXVvMk5Wc29JeTQ2UFVmNGctMkRNWG1UYlFNMTdKX1BJS2lKOFd3bGRicDBfaVhVUnlLX2RpVE1iUWwtS1oxYVVwQU5jVF9MM2k0Q0JFRGNHVGg2TS10RWo?oc=5",
+      "title": "3 Crypto Stocks to Watch as Investors Seek Sustainable Revenues in 2027 - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNmtwVzd0WHlpRTAwTzF2ZnptTmRtYlozc1hETzg5X196SUtiN3BVZGlSMWNxZm4wdWZiT1JESzQxa0haNjU5WWYtdUdkQTdJSUljN3dWZnNjbXNQakdJeGlOSjdOT0ZTRXJCX25lZXptUkhTZGtmM2k0b2Q4MG5EX3pWY0FhZkQyRWM1VE9POGtVTGQyemtDOFVR?oc=5",
       "source": "Nasdaq",
-      "published": "2026-12-28 13:10 UTC"
+      "published": "2026-12-29 14:19 UTC"
     },
     {
-      "title": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTnNoY3lMeHdEdE5jRm8wMDhkUDRRM2pxU2YzanRUT2xRbHVtY1hjY3I4T3JVWTZRakxiQVhlQl9ZaVdLWFg5ajg5OU1QbXFVY2JKSnFaRlVpTjMwejR3SGl3TkpaSk13UmdCZ3U1QlQ2UkxBNzlKQ3Q5R3NKQkNXMWp0WVJmUlZOTzk5QzNLZ2dYelc3NXVzZVZBbkg1TWQwWmMycXhEYlVjbVdlSFUyektLZUxJSHM?oc=5",
-      "source": "24/7 Wall St.",
-      "published": "2026-12-29 14:28 UTC"
+      "title": "US stocks end lower as AI concerns and rising Treasury yields weigh - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSEgybkZ4b3FZdU1odzZNWjg3c1A3cUY0NktYLVUydjlqZmUybEs0YWdZaVpsSE9pWkdsY2NleHdrTDhjcWdadGhwYUZvME1nUnFuMXF4NjZISVpMYjhhRWxrejg0cm5yUzFLMW9GZG9mMVU2VGh4ZE5hVmt0SXdkLVhVZlROUlZPLVZ0MVhXN3Yyc3Bpc1ZYRU5RQnY2N1pZY0c0bnZKamMyRUZoak1aS0docFBEclMyRWgtSk1FX0gwQXJpWTNOcHZPaHdnSFVQSnkzb2Nta1BEMk5taUlrWTltVkNTT0FkUnk3VVp30gHzAUFVX3lxTE9qTU95Vy1XS2VUZ2UyNF9yS2xCY2Y2UVcxa04zOGZJX21zTENnQVJ3dGdEUGtYZE4xOGEzWjlMTy1PbEJ6XzQ3OGtDdnRNcXBmYWRWQ01UU2VFZi12cklsUE1NSXRxOFBha19RYXpOOVNfYk9YYnI5Uk0zeERJdnlDUUlObG16MExoSkhYX3J2X3Q5dERiSVFDb2VGVXRYSWtWR1NFOFJTdWZkY1JJVS1xa2xpN0JicVNIcEhiaEtXWFJYYkJkUlpicG1HU0FPUi1icXVPNGdZanljTmkwVnducHY4M0xnNW9vaEJFRktENndkOA?oc=5",
+      "source": "The Economic Times",
+      "published": "2026-12-29 21:14 UTC"
     },
     {
-      "title": "Stocks Churn, Bonds Fall in Run-Up to Fed Minutes: Markets Wrap - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
-      "source": "Bloomberg.com",
-      "published": "2026-12-28 22:17 UTC"
+      "title": "[New York Stock Market] Three Major Indexes Close Lower... Tech Stocks Weaken on Rising Treasury Yields and Google Hack - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Oak53WF9BU3daLUh3ZWJVb2VYX1FlRURDU3VYSTVEdmxNcmlQRDFuY3hzREJaNXpJbnJ5NE1SR1VoVmE0eEdudlUyR19IYmVQRlpTZ2ZOLXhIZTlLWXVFbjY1TFU?oc=5",
+      "source": "아시아경제",
+      "published": "2026-12-29 21:20 UTC"
     },
     {
-      "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks - Boston Herald",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5eDVtbjdWYnQyMkVwdURfV19DSlNfeEt3cjEzQ1ZqQ0g3YndCOHF5ZDZQWGRmS1FPM3E5THk2MUM3YWhaa3lXSVNfc2d2OEpOZVlfSGo1U19iWFFQX0lkZDRWdWstWFFZNWhpRlNnU3ZqOE90cU1JVm5pNA?oc=5",
-      "source": "Boston Herald",
-      "published": "2026-12-28 15:36 UTC"
+      "title": "Nasdaq 100 Index May Face Downward Pressure as US ITC Launches Semiconductor Section 337 Investigation - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjkzZnFpbDM2MmhldS12dmtqSnRuMFZLempwTWtXR3J1ZS1uelJmVWk2SzV3dTVnclUtcHJ6MjNkYzNja0JXMFV0VlRJMXRWM2dQLTNvRzZ4NGZHUkJfeE1ERXo5Y1g1TlZWVzBQc28tVjF1VmhNTXFTNjFUVjlIUFd1VVQ0c2syQTI0VlJaN1lVTkEwSnFoUTNjbUp0M3lSbTRzMm1jY0l0ZkJEWm9falpnWEFTZ29VenNjREp4ejJBeURmYUk4?oc=5",
+      "source": "TradingKey",
+      "published": "2026-12-30 06:26 UTC"
+    },
+    {
+      "title": "Why Teradyne (NASDAQ:TER) Slid on the S&P Index: Chip-Test Stocks Buckled Ahead of the Export-Control Law - Kalkine Media",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOS0RJekxuWUphYXlQLTV0Nll4ZW5FODlyLVFDRnB6MkIta19SS3JHY0pQX1k3SGVYX1YtSWZBMWFPdHd5czd1MzZITW5CX1FueU5JaTVRYlpodTk1aWstVnBneGIxTWFvOUwyUEtOeXVuTEZONGJYbkNuczFiSzk3ZTR1R0NPT3YtckplajZkMk04RFlUejAtbEk1aVVuT1hpVE9zYWhiTG9kU2Vlb2Faa2pUbDVoNW11cVlKcEVfQzRBZi1jT0tZMXhpWnBJem5jX241WDl4Q3NYNk1QeDg0?oc=5",
+      "source": "Kalkine Media",
+      "published": "2026-12-30 11:44 UTC"
+    },
+    {
+      "title": "U.S. Stocks Move Mostly Lower Amid Lingering Interest Rate Concerns - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd0F5dktMNzVMMWp0UV92TXlya2ZPcGVDcVdpQkNGX19mY0NaUWhrSXNPOFZXaWRaUm9pU0dJQnBnckRKU01zT2lSV3RvVjFmYjhzUkhkTEhWWkg1QnpxY2lwOWgtbHUwWTdtU0RzRm0wNkozNEkyU0RxZzUzblQ3TTlXTjZoeEQ4OWo5eU1LMnVRbnZJa2tlTDcwUTBEUQ?oc=5",
+      "source": "Nasdaq",
+      "published": "2026-12-29 21:19 UTC"
+    },
+    {
+      "title": "4 Low-Beta Defensive Stocks to Buy as Consumer Confidence Shrinks - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM281YU1BWkIxNTlGWE9ucGRSWHV6RExEUFZ1VmJmRUZVeDJhMkNyUnY4c3d5VW5mRTI5YmtqN1J0bDQxX0Nab3pwcW5NbER4dEk0bmwyT3daa0RKdTZVYlhZN1lHWGxxZVd3OTVNNzFuZVZXdEFNU3BwZkRVRVpRRUQ1NlpEQzF4VnBONVM3RDQwLW9BdEE?oc=5",
+      "source": "Nasdaq",
+      "published": "2026-12-29 12:36 UTC"
+    },
+    {
+      "title": "S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes - The Lufkin Daily News",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVFNTMW9hbGVodTFPYjhlOS1TSmVtcngxU2k0N2NCbHhRYjZ2RzNZNFRVN0h3NXVRbVhBNlBYYzQzY3V0aXp0TU9hSmFiZXpmWHY1Y3ZHcVNudm9mQlNKVVBnNm5aLUFvdHBzMzZzM2FTZzJyREsyaWxEWTlOU2hEeTJDUFhvQnpBTVdYWXotR0lObWpiSmpCQ0pXY2FJSDdqU0ItV0FEZ3BCVTZDUFNDelEwWTI0LUFYYzRTTVdXNzY0R3phSGozWDVzaW9OcmNQZlJqdWRCQ1duZk1kT1hnZnNtdWM3azgwb3NNNWU0R0JGUEk5S2Q5d3pn?oc=5",
+      "source": "The Lufkin Daily News",
+      "published": "2026-12-30 14:33 UTC"
+    },
+    {
+      "title": "Nasdaq 100: Tech Selling, Rising Treasury Yields Pressure Stocks - FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR1lfM3VPOVFxZmlTcjlCOFFUbXhnVkZXWkpFcGxMeFVlZWlsNXJYRXNlTENiMFFJVGZpZlhVelBTT3M3NlhtNVlORDdQdXNlLXFrSHhhYnJMc09tOW5QanJSc0dzb2JpYmhhSFBza3ZVOXZXR21GdHFqSERBbFVPSTg1c2R2RlhubV9qMk9Pd3JMV2ZhQTBQMlRmNHhsNEM1UzJtWDdTRWhFeGhxcjVCcFpOYw?oc=5",
+      "source": "FXEmpire",
+      "published": "2026-12-30 03:22 UTC"
+    },
+    {
+      "title": "Dow Jones opens flat as AI concerns and Fed Minutes weigh on stocks - Invezz",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdVY3X213UVJlX3FPc094ZG4xbVpVbS13V1pGZDlvMFdYaFhiWWV6VnRKTmlYdzhRVmh3bldSRDJmdEpvWjlxWGhLbTdDMjlhSVVFSzZtTkN2YzludjEzUnNHaXFUOUdFWXdsYWtnS2NBYTBMaVNIWVVlNFZtdWZWai0zWGdxb2JuOG9rQnB2TkFab29Gem81aGNHc2pkT3puWVNSMzlsUk1aUQ?oc=5",
+      "source": "Invezz",
+      "published": "2026-12-30 14:50 UTC"
     }
   ],
   "errors": []
